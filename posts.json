@@ -3,7 +3,7 @@
  "posts": [
   {
    "id": "2026-12-17-cdk46-inhibitor-choice-hr-positive-abtc",
-   "caption": "HR+/HER2− advanced breast cancer: all four CDK4/6 inhibitors add PFS benefit to endocrine therapy, but only ribociclib and abemaciclib improved overall survival; palbociclib's OS interval crosses 1.0. Lancet Oncol 2026 · 11 phase 3 trials, 6,035 patients · doi:10.1016/S1470-2045(26)00053-7",
+   "caption": "HR+/HER2− advanced*breast cancer: all four CDK4/6 inhibitors add PFS benefit to endocrine therapy, but only ribociclib and abemaciclib improved overall survival; palbociclib's OS interval crosses 1.0. Lancet Oncol 2026 · 11 phase 3 trials, 6,035 patients · doi:10.1016/S1470-2045(26)00053-7",
    "image_url": "https://drive.google.com/uc?export=download&id=1d09-7_wXDRA9wodHW9GJ8xxHleteIS4f",
    "posted": true,
    "posted_at": "2026-12-17T17:44:17Z",
@@ -16,6 +16,12 @@
    "posted": true,
    "posted_at": "2026-12-17T17:45:17Z",
    "message_id": 8
+  },
+  {
+   "id": "2026-12-18-axillary-surgery-deescalation-ypn1mi",
+   "caption": "After neoadjuvant chemotherapy, residual nodal micrometastases (ypN1mi) did not mandate completion ALND in HR-positive or HER2-positive disease given regional nodal irradiation: 3-year any axillary recurrence 2.0% overall, no difference by surgery (2.3% vs 1.7%); in TNBC, omitting ALND raised recurrence (8.7% vs 2.4%). Montagna et al., Lancet Oncol 2026;27:57-67.",
+   "image_url": "https://drive.google.com/uc?export=download&id=1USWV9gmMs-oBZzc5qKcqoIhpQldZwn7g",
+   "posted": false
   }
  ]
 }
