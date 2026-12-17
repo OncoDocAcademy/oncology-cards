@@ -2,8 +2,8 @@ name: post-card
 
 on:
   schedule:
-    - cron: '0 5 * * *'    # 08:00 Riyadh
-    - cron: '0 17 * * *'   # 20:00 Riyadh
+    - cron: '15 5 * * *'    # 08:15 Riyadh, after the 08:00 build
+    - cron: '15 17 * * *'   # 20:15 Riyadh, after the 20:00 build
   workflow_dispatch:
 
 permissions:
