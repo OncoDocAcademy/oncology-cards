@@ -1,4 +1,17 @@
 {
  "channel": "@OncoDoc_Academy",
- "posts": []
+ "posts": [
+  {
+   "id": "2026-12-17-cdk46-inhibitor-choice-hr-positive-abtc",
+   "caption": "HR+/HER2− advanced breast cancer: all four CDK4/6 inhibitors add PFS benefit to endocrine therapy, but only ribociclib and abemaciclib improved overall survival; palbociclib's OS interval crosses 1.0. Lancet Oncol 2026 · 11 phase 3 trials, 6,035 patients · doi:10.1016/S1470-2045(26)00053-7",
+   "image_url": "https://drive.google.com/uc?export=download&id=1d09-7_wXDRA9wodHW9GJ8xxHleteIS4f",
+   "posted": false
+  },
+  {
+   "id": "2026-12-17-her2-low-ultralow-trastuzumab-deruxtecan",
+   "caption": "DESTINY-Breast06: after endocrine therapy, T-DXd improved PFS over chemotherapy in HR+/HER2-low advanced breast cancer (13.2 vs 8.1 mo; HR 0.62, 0.52–0.75), with consistent but exploratory HER2-ultralow results (HR 0.78, 0.50–1.21); OS immature, ILD/pneumonitis 11.3%. Bardia et al., N Engl J Med 2024;391:2110-22.",
+   "image_url": "https://drive.google.com/uc?export=download&id=1A17z2FciB4dgeK8W_NE5IrvG_s0fDkuG",
+   "posted": false
+  }
+ ]
 }
