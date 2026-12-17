@@ -1,5 +1,12 @@
 {
- "channel": "@OncoDoc_Academy",
- "note": "Video queue, separate from the card queue (posts.json). Posted at 01:15, 07:15, 13:15 and 19:15 Riyadh. Videos are 2-3 minutes, vertical 9:16. Caption max 1024 characters.",
- "posts": []
+  "channel": "@OncoDoc_Academy",
+  "note": "Video queue, separate from the card queue (posts.json). Posted at 01:15, 07:15, 13:15 and 19:15 Riyadh. Videos are 2-3 minutes, vertical 9:16. Caption max 1024 characters.",
+  "posts": [
+    {
+      "id": "2026-12-18-bedside-vbg-step-by-step",
+      "caption": "VBG step by step: pH first, then name the primary process, then check compensation, then always calculate the anion gap.\nEstimated PaCO2 = PvCO2 − 6 mm Hg; in metabolic acidosis, Winter's formula (1.5 × HCO3 + 8 ± 2) tells you whether a second disorder is hiding.\nTrap: do not judge oxygenation from a venous gas — an arterial gas is preferred for that question.\nSource: Berend K, de Vries APJ, Gans ROB. N Engl J Med. 2014. DOI: 10.1056/NEJMra1003327. PMID: 25295502.\nQuestions: 1) pH 7.30, PvCO2 31, HCO3 12 — what is the primary process? 2) Is compensation appropriate by Winter's formula? 3) Na 140, Cl 104, HCO3 12 — what is the anion gap, and what causes do you look for?",
+      "video": "videos/2026-12-18-bedside-vbg-step-by-step.mp4",
+      "posted": false
+    }
+  ]
 }
