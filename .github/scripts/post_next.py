@@ -13,9 +13,14 @@ if isinstance(data, dict):
     posts = data.get('posts', [])
 else:
     posts = data; data = {'channel': CHAT, 'posts': posts}
-entry = next((p for p in posts if not p.get('posted')), None)
+
+# Pally's cards go first; entries from other tools (source: muse) wait while a Pally card is pending.
+pending = [p for p in posts if not p.get('posted')]
+pending.sort(key=lambda p: 1 if str(p.get('source', 'pally')).lower() == 'muse' else 0)
+entry = pending[0] if pending else None
 if not entry:
     print('no pending card'); sys.exit(0)
+print('picked', entry.get('id'), 'source', entry.get('source', 'pally'))
 
 if entry.get('image') and os.path.exists(entry['image']):
     data_bytes = open(entry['image'], 'rb').read()
