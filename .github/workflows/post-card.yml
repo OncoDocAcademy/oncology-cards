@@ -1,0 +1,21 @@
+name: post-card
+
+on:
+  schedule:
+    - cron: '0 5 * * *'    # 08:00 Riyadh
+    - cron: '0 17 * * *'   # 20:00 Riyadh
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post next pending card to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT: '@OncoDoc_Academy'
+        run: python3 .github/scripts/post_next.py
