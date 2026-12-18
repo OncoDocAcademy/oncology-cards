@@ -14,13 +14,11 @@ if isinstance(data, dict):
 else:
     posts = data; data = {'channel': CHAT, 'posts': posts}
 
-# Pally's cards go first; entries from other tools (source: muse) wait while a Pally card is pending.
-pending = [p for p in posts if not p.get('posted')]
-pending.sort(key=lambda p: 1 if str(p.get('source', 'pally')).lower() == 'muse' else 0)
-entry = pending[0] if pending else None
+# Queue order is file order: first entry not posted. (No Muse cards go in this queue; charter 4.1 #6.)
+entry = next((p for p in posts if not p.get('posted')), None)
 if not entry:
     print('no pending card'); sys.exit(0)
-print('picked', entry.get('id'), 'source', entry.get('source', 'pally'))
+print('picked', entry.get('id'))
 
 if entry.get('image') and os.path.exists(entry['image']):
     data_bytes = open(entry['image'], 'rb').read()
