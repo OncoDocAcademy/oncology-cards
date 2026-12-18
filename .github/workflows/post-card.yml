@@ -7,6 +7,10 @@ on:
     - cron: '15 21 * * *'   # 00:15 Riyadh, after the 00:00 build
   workflow_dispatch:
 
+concurrency:
+  group: post-card
+  cancel-in-progress: false
+
 permissions:
   contents: write
 

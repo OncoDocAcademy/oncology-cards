@@ -8,6 +8,10 @@ on:
     - cron: '15 16 * * *'   # 19:15 Riyadh
   workflow_dispatch:
 
+concurrency:
+  group: post-video
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
