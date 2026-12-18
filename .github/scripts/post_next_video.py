@@ -1,5 +1,8 @@
 import base64, json, os, sys, time, uuid, urllib.request, urllib.error
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from verify_refs import verify_caption
+
 REPO = os.environ.get('GITHUB_REPOSITORY', 'OncoDocAcademy/oncology-cards')
 TOKEN = os.environ.get('GITHUB_TOKEN', '')
 BOT = os.environ.get('TELEGRAM_BOT_TOKEN', '')
@@ -18,6 +21,13 @@ entry = next((p for p in posts if not p.get('posted')), None)
 if not entry:
     print('no pending video'); sys.exit(0)
 print('picked', entry.get('id'))
+
+problems = verify_caption(entry.get('caption', ''))
+if problems:
+    print('Reference check failed for', entry.get('id'))
+    for p in problems:
+        print(' -', p)
+    sys.exit(1)
 
 if entry.get('video') and os.path.exists(entry['video']):
     data_bytes = open(entry['video'], 'rb').read()
