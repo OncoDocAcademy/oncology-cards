@@ -88,8 +88,10 @@
    "id": "2026-12-19-crown-lorlatinib-alk-nsclc-5year-pfs",
    "caption": "In advanced ALK-positive NSCLC, how does lorlatinib compare with crizotinib at 5 years? In CROWN (296 patients randomized 1:1; lorlatinib 100 mg once daily, n=149, vs crizotinib 250 mg twice daily, n=147), 5-year progression-free survival was 60% (95% CI 51 to 68) vs 8% (95% CI 3 to 14); HR 0.19 (95% CI 0.13 to 0.27). Median PFS was not reached vs 9.1 months. The safety profile was consistent with prior analyses. Solomon BJ, et al. J Clin Oncol. 2024. DOI: 10.1200/JCO.24.00581. PMID: 38819031. Questions: 1) What were the two doses? 2) What was median PFS in each group?",
    "image_url": "https://drive.google.com/uc?id=1xwfljxEW-fmJYic__K25NwKMork7AaDQ&export=download",
-   "posted": false,
-   "source": "muse"
+   "posted": true,
+   "source": "muse",
+   "posted_at": "2026-12-19T19:16:14Z",
+   "message_id": 26
   }
  ]
 }
