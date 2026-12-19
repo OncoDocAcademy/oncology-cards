@@ -66,6 +66,13 @@
    "source": "updates",
    "posted_at": "2026-12-19T07:16:47Z",
    "message_id": 20
+  },
+  {
+   "id": "2026-12-19-rampart-durvalumab-tremelimumab-rcc",
+   "caption": "Resected renal cell carcinoma at intermediate or high risk: adding tremelimumab to adjuvant durvalumab (durvalumab 1500 mg 4-weekly up to 13 cycles; tremelimumab 75 mg with the first two doses) improved disease-free survival versus active monitoring in the phase 3 RAMPART trial (790 randomised; HR 0.65, 95% CI 0.45-0.93; one-sided P=0.009). Benefit was seen at higher recurrence risk (HR 0.52, 0.34-0.80) but not at intermediate risk (HR 1.19, 0.61-2.32); durvalumab monotherapy did not meet the prespecified threshold (HR 0.74, 0.53-1.04). Grade 3-5 adverse events 41% vs 30% vs 9%; treatment-related deaths 2 (combination) and 1 (monotherapy). Abstract-only. Larkin J, et al. Ann Oncol 2026. doi:10.1016/j.annonc.2026.12.004 · PMID 43205649",
+   "image_url": "https://drive.google.com/uc?export=download&id=1RGnm9nVHrFsAtICL5A_pXxo43XOQobTS",
+   "posted": false,
+   "source": "discovery"
   }
  ]
 }
