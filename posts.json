@@ -97,8 +97,10 @@
    "id": "2026-12-19-olympia-adjuvant-olaparib-gbrca-breast",
    "caption": "In germline BRCA1/2 pathogenic-variant, HER2-negative high-risk early breast cancer, does 1 year of adjuvant olaparib improve overall survival? In OlympiA (1,836 patients randomized to olaparib or placebo after (neo)adjuvant chemotherapy, surgery, and radiation if indicated), at median follow-up of 3.5 years overall survival improved significantly (HR 0.68; 98.5% CI 0.47 to 0.97; P = 0.009); 4-year OS was 89.8% vs 86.4%. Four-year invasive disease-free survival was 82.7% vs 75.4%, and distant disease-free survival 86.5% vs 79.1%. No new safety signals were identified. Geyer CE Jr, Garber JE, Gelber RD, et al. Ann Oncol. 2022. DOI: 10.1016/j.annonc.2022.09.159. PMID: 36228963. Questions: 1) How long was olaparib given? 2) What was 4-year OS in each group?",
    "image_url": "https://drive.google.com/uc?id=107JLXB5cZ60UiorKAl3CumJEs4O3Wv3F&export=download",
-   "posted": false,
-   "source": "muse"
+   "posted": true,
+   "source": "muse",
+   "posted_at": "2026-12-20T01:16:16Z",
+   "message_id": 28
   },
   {
    "id": "2026-12-20-vte-prophylaxis-ambulatory-khorana",
