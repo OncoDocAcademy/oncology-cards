@@ -1,7 +1,7 @@
 import json, re, sys, time, urllib.parse, urllib.request
 
 PMID_RE = re.compile(r'PMID[:\s#]*((?:\d[\s\-]*){5,9}\d)', re.I)
-DOI_RE = re.compile(r'10\.\d{4,9}/[^\s,\)\]\"<>]+', re.I)
+DOI_RE = re.compile(r'10\.\d{4,9}/[^\s,\]\"<>]+', re.I)
 
 
 def _get(url, timeout=30):
@@ -18,7 +18,9 @@ def verify_caption(caption):
             pmids.append(p)
     dois = []
     for m in DOI_RE.finditer(caption):
-        d = m.group(0).rstrip(').,;:\u2014-').lower()
+        d = m.group(0).rstrip('.,;:\u2014-').lower()
+        while d.endswith(')') and d.count(')') > d.count('('):
+            d = d[:-1].rstrip('.,;:\u2014-')
         if d not in dois:
             dois.append(d)
     for p in pmids:
