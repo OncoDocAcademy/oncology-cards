@@ -94,7 +94,9 @@
    "id": "2026-12-20-niagara-perioperative-durvalumab-bladder",
    "caption": "In cisplatin-eligible muscle-invasive bladder cancer, does perioperative durvalumab added to neoadjuvant gemcitabine-cisplatin improve outcomes? NIAGARA (533 durvalumab vs 530 comparison): estimated event-free survival at 24 months 67.8% vs 59.8% (HR 0.68; 95% CI 0.56 to 0.82; P<0.001); overall survival at 24 months 82.2% vs 75.2% (HR 0.75; 95% CI 0.59 to 0.93; P = 0.01). Grade 3 or 4 treatment-related adverse events: 40.6% vs 40.9%. Powles T, Catto JWF, Galsky MD, et al. N Engl J Med. 2024. DOI: 10.1056/NEJMoa2408154. PMID: 39282910. Questions: 1) Who was eligible? 2) What were the 24-month EFS and OS rates? 3) How often was radical cystectomy performed?",
    "video_url": "https://drive.google.com/uc?id=13VeP8vjTaZA2VghkuNSIGZGoyjfoW33E&export=download",
-   "posted": false
+   "posted": true,
+   "posted_at": "2026-12-20T10:43:56Z",
+   "message_id": 33
   }
  ]
 }
