@@ -114,8 +114,10 @@
    "id": "2026-12-20-checkmate816-neoadjuvant-nivolumab-os",
    "caption": "In resectable stage IB to IIIA NSCLC, does adding nivolumab to neoadjuvant chemotherapy improve overall survival? In CheckMate 816 (358 patients: 179 nivolumab plus chemotherapy vs 179 chemotherapy alone, three cycles then surgery; median follow-up 68.4 months), 5-year overall survival was 65.4% vs 55.0% (HR for death 0.72; 95% CI 0.523 to 0.998; P = 0.048). Exploratory: 5-year OS with nivolumab plus chemotherapy was 95.3% with a pathological complete response vs 55.7% without. No new safety signals were observed. Forde PM, Spicer JD, Provencio M, et al. N Engl J Med. 2025. DOI: 10.1056/NEJMoa2502931. PMID: 40454642. Questions: 1) How many cycles before surgery? 2) What was 5-year OS in each group?",
    "image_url": "https://drive.google.com/uc?id=1jJN7DpslGFz7Zwb8f7zv0ChArYFpcgDa&export=download",
-   "posted": false,
-   "source": "muse"
+   "posted": true,
+   "source": "muse",
+   "posted_at": "2026-12-20T07:16:12Z",
+   "message_id": 31
   },
   {
    "id": "2026-12-20-excaliber-rrmm-iberdomide-triplet",
