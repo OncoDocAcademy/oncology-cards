@@ -196,6 +196,13 @@
    "posted": true,
    "posted_at": "2026-12-21T14:09:52Z",
    "message_id": 46
+  },
+  {
+   "id": "2026-12-21-keynote024-pembrolizumab-pdl1-high-nsclc",
+   "caption": "Advanced NSCLC, PD-L1 on at least 50% of tumour cells: pembrolizumab alone or chemotherapy? KEYNOTE-024 open-label phase 3, 305 previously untreated patients, no sensitising EGFR mutation or ALK translocation. Median PFS 10.3 vs 6.0 months (HR 0.50; 95% CI 0.37 to 0.68; P<0.001); overall survival at 6 months 80.2% vs 72.4% (HR 0.60; 95% CI 0.41 to 0.89; P=0.005); response 44.8% vs 27.8%. Grade 3, 4 or 5 treatment-related adverse events: 26.6% vs 53.3%. Reck M, Rodríguez-Abreu D, Robinson AG, et al. N Engl J Med. 2016. DOI: 10.1056/NEJMoa1606774. PMID: 27718847. Questions: 1) What PD-L1 level was required? 2) Which driver alterations were excluded? 3) How did grade 3-5 treatment-related events compare?",
+   "image_url": "https://drive.google.com/uc?id=18-F6jNFTJ_Zqi7mWDEHUDNXOSFZW30q1&export=download",
+   "posted": false,
+   "source": "muse"
   }
  ]
 }
