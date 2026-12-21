@@ -21,19 +21,15 @@ OncoDoc Academy's public channel @OncoDoc_Academy is posted through a Telegram b
 3. Manual run: Actions -> post-card -> Run workflow.
 
 ## Caption rules
-- Every caption ends with the standard links footer below, appended verbatim as the last lines after a blank line: the footer is part of the caption, not prose. Copy it character for character; do not reword, reorder, shorten or drop a link.
+- Every caption ends with the links footer below, appended verbatim as the last line after a blank line: one short line pointing to the OncoDoc Academy links page, which lists all nine channels (Telegram, WhatsApp, Instagram, Facebook). Copy it character for character; do not reword or drop the link.
 - Maximum 1024 characters for cards and videos (Telegram's caption limit). `.github/scripts/validate_queues.py` refuses any queue entry over 1024, and `post_next_video.py` exits without posting an over-long video caption; the card poster sends whatever the validator let through and Telegram refuses anything over its limit. Nothing truncates a caption.
-- The footer is 424 characters (426 with the blank line before it), so the takeaways, source and questions must fit in about 598 characters.
+- The footer is 44 characters (46 with the blank line before it), so the takeaways, source and questions must fit in about 978 characters. The footer link points to the links page at https://oncodocacademy.github.io/, which lists all nine channels.
 
 ```
-Follow OncoDoc:
-Telegram: https://t.me/OncoDoc_Academy · https://t.me/VTE_PROPHYLAXIS · https://t.me/Jobs_adds
-WhatsApp: https://whatsapp.com/channel/0029Vb96eYy90x2uva4hAB37 · https://whatsapp.com/channel/0029Vb9zzDzGE56uGMzBiW29
-Instagram: https://www.instagram.com/oncodocacademy/ · https://www.instagram.com/notice_it_early/
-Facebook: https://www.facebook.com/1520984031100125 · https://www.facebook.com/1491948057335710
+All links: https://oncodocacademy.github.io/
 ```
 
-Every caption ends with the standard links footer (the block above); keep the whole caption within the platform limit — if it exceeds 1024 characters, shorten the prose, never the footer.
+Every caption ends with this links footer; keep the whole caption within the platform limit — if it exceeds 1024 characters, shorten the prose, never drop the footer.
 
 ## Files
 - `.github/workflows/post-card.yml` — card schedule and permissions
