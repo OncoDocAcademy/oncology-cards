@@ -113,6 +113,12 @@
    "posted": true,
    "posted_at": "2026-12-20T22:16:00Z",
    "message_id": 38
+  },
+  {
+   "id": "2026-12-21-keynote189-pembrolizumab-chemotherapy-nsclc",
+   "caption": "First-line metastatic nonsquamous NSCLC without EGFR/ALK mutations: add pembrolizumab to chemotherapy? KEYNOTE-189 phase 3, 616 patients, median follow-up 10.5 months: overall survival at 12 months 69.2% vs 49.4% (HR for death 0.49; 95% CI 0.38 to 0.64; P<0.001); median PFS 8.8 vs 4.9 months (HR 0.52; 95% CI 0.43 to 0.64; P<0.001). Grade 3 or higher adverse events: 67.2% vs 65.8%. Benefit was seen across all PD-L1 categories evaluated. Gandhi L, Rodriguez-Abreu D, Gadgeel S, et al. N Engl J Med. 2018. DOI: 10.1056/NEJMoa1801005. PMID: 29658856. Questions: 1) Who was eligible? 2) What was 12-month overall survival in each group? 3) Did PD-L1 category change the direction of benefit?",
+   "video_url": "https://drive.google.com/uc?id=1dcx0oSOSZPPkCxbJJilfbIZREymDNTg2&export=download",
+   "posted": false
   }
  ]
 }
