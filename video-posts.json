@@ -1,140 +1,141 @@
 {
- "channel": "@OncoDoc_Academy",
- "note": "Video queue, separate from the card queue (posts.json). Posted at 01:15, 07:15, 13:15 and 19:15 Riyadh. Videos are 2-3 minutes, vertical 9:16. Caption max 1024 characters.",
- "posts": [
-  {
-   "id": "2026-12-18-bedside-vbg-step-by-step",
-   "caption": "VBG step by step: pH first, then name the primary process, then check compensation, then always calculate the anion gap.\nEstimated PaCO2 = PvCO2 − 6 mm Hg; in metabolic acidosis, Winter's formula (1.5 × HCO3 + 8 ± 2) tells you whether a second disorder is hiding.\nTrap: do not judge oxygenation from a venous gas — an arterial gas is preferred for that question.\nSource: Berend K, de Vries APJ, Gans ROB. N Engl J Med. 2014. DOI: 10.1056/NEJMra1003327. PMID: 25295502.\nQuestions: 1) pH 7.30, PvCO2 31, HCO3 12 — what is the primary process? 2) Is compensation appropriate by Winter's formula? 3) Na 140, Cl 104, HCO3 12 — what is the anion gap, and what causes do you look for?",
-   "video": "videos/2026-12-18-bedside-vbg-step-by-step.mp4",
-   "posted": true,
-   "posted_at": "2026-12-17T22:43:13Z",
-   "message_id": 10
-  },
-  {
-   "id": "2026-12-17-basics-hallmarks-of-cancer",
-   "caption": "The hallmarks of cancer are six biological capabilities acquired during the multistep development of human tumors.\nTwo emerging hallmarks were added: reprogramming of energy metabolism and evading immune destruction, with genome instability and inflammation underneath.\nSource: Hanahan D, Weinberg RA. Hallmarks of Cancer: The Next Generation. Cell. 2011. DOI: 10.1016/j.cell.2011.02.013. PMID: 21376230.\nWhich hallmark does your next cancer drug target? Which hallmarks can the tumor still use to escape?",
-   "video": "videos/2026-12-17-basics-hallmarks-of-cancer.mp4",
-   "posted": true,
-   "posted_at": "2026-12-18T04:59:47Z",
-   "message_id": 11
-  },
-  {
-   "id": "2026-12-18-trials-hazard-ratio-confidence-interval",
-   "caption": "HR is a ratio of instantaneous event rates, not months gained: below 1 favours treatment when the event is death or progression.\nAlways read the 95% CI: does it include 1, and is it narrow enough to exclude a trivial effect?\nPair every relative effect with absolute benefit and toxicity before quoting a trial.\nSource: Spruance SL, Reid JE, Grace M, Samore M. Hazard ratio in clinical trials. Antimicrob Agents Chemother. 2004. DOI: 10.1128/AAC.48.8.2787-2792.2004. PMID: 15273082.\nQuestions: 1) A hypothetical HR for death is 0.70 — what exactly is 30% lower? 2) Why can HR 2 not be read as living twice as long? 3) What two things do you check in every CI?",
-   "video": "videos/2026-12-18-trials-hazard-ratio-confidence-interval.mp4",
-   "posted": true,
-   "posted_at": "2026-12-18T10:53:54Z",
-   "message_id": 13
-  },
-  {
-   "id": "2026-12-18-guideline-early-breast-cancer-workup",
-   "caption": "Early breast cancer (ESMO 2026, online ahead of print): classify by HR and HER2 status before discussing systemic therapy.\nCore needle biopsy with type, grade, ER, PgR, HER2 (FISH if equivocal) and Ki-67; PD-L1 does not guide treatment in early TNBC [I, E].\nSource: Trapani D, Brunt AM, Dawood S, et al. Ann Oncol. 2026. DOI: 10.1016/j.annonc.2026.11.003. PMID: 43085660.\nQuestions: 1) In whom can gene expression assays be recommended? 2) When is chest/abdominal staging imaging recommended?",
-   "video": "videos/2026-12-18-guideline-early-breast-cancer-workup.mp4",
-   "posted": true,
-   "posted_at": "2026-12-18T16:46:54Z",
-   "message_id": 15
-  },
-  {
-   "id": "2026-12-18-adaura-adjuvant-osimertinib-survival",
-   "caption": "After complete resection of EGFR-mutated stage IB–IIIA NSCLC, does adjuvant osimertinib improve survival? ADAURA: 5-year overall survival 88% vs 78% with placebo in stage IB–IIIA (HR for death 0.49; 95.03% CI 0.34–0.70), and 85% vs 73% in stage II–IIIA (HR 0.49; 95.03% CI 0.33–0.73). Treatment was osimertinib 80 mg once daily until recurrence, completion of 3 years, or a discontinuation criterion. Tsuboi M, Herbst RS, John T, et al. N Engl J Med. 2023. DOI: 10.1056/NEJMoa2304594. PMID: 37272535. Questions: 1) Which stages were included? 2) What was the absolute 5-year survival difference overall? 3) How long was treatment given?",
-   "video_url": "https://drive.google.com/uc?id=1me1Q9q2cdCjo5fb4FEFTR3dHWgHWz5_n&export=download",
-   "posted": true,
-   "posted_at": "2026-12-18T22:16:01Z",
-   "message_id": 16
-  },
-  {
-   "id": "2026-12-19-ev302-enfortumab-vedotin-pembrolizumab-urothelial",
-   "caption": "In previously untreated locally advanced or metastatic urothelial carcinoma, does enfortumab vedotin + pembrolizumab beat platinum-based chemotherapy? EV-302 (886 patients, randomized 1:1): median progression-free survival 12.5 vs 6.3 months (HR 0.45; 95% CI 0.38 to 0.54; P<0.001) and median overall survival 31.5 vs 16.1 months (HR 0.47; 95% CI 0.38 to 0.58; P<0.001), at median follow-up for survival of 17.2 months. Treatment-related grade 3 or higher adverse events: 55.9% vs 69.5%. Powles T, Valderrama BP, Gupta S, et al. N Engl J Med. 2024. DOI: 10.1056/NEJMoa2312117. PMID: 38446675. Questions: 1) What were the two primary end points? 2) How was the chemotherapy platinum chosen? 3) What was the median number of cycles in each group?",
-   "video_url": "https://drive.google.com/uc?id=1Y54n9tlouPDRti-t1_uCmBwExlbbdUt0&export=download",
-   "posted": true,
-   "posted_at": "2026-12-19T10:15:58Z",
-   "message_id": 21
-  },
-  {
-   "id": "2026-12-19-keynote522-perioperative-pembrolizumab-survival",
-   "caption": "In previously untreated stage II or III triple-negative breast cancer, does adding pembrolizumab to neoadjuvant chemotherapy and continuing it after surgery improve overall survival? KEYNOTE-522: estimated overall survival at 60 months was 86.6% (95% CI 84.0 to 88.8) with pembrolizumab-chemotherapy vs 81.7% (95% CI 77.5 to 85.2) with placebo-chemotherapy (P=0.002), at median follow-up 75.1 months. Adverse events were consistent with the established safety profiles of pembrolizumab and chemotherapy. Schmid P, Cortes J, Dent R, et al. N Engl J Med. 2024. DOI: 10.1056/NEJMoa2409932. PMID: 39282906. Questions: 1) Which stages were included? 2) What was the absolute difference at 60 months? 3) How many adjuvant cycles were given?",
-   "video_url": "https://drive.google.com/uc?id=1WFJtUHgSNefl7aT-vd9hySFOp_ayiKSR&export=download",
-   "posted": true,
-   "posted_at": "2026-12-19T16:16:00Z",
-   "message_id": 24
-  },
-  {
-   "id": "2026-12-19-pacific-durvalumab-stage-iii-nsclc-5year",
-   "caption": "In unresectable stage III NSCLC with no progression after concurrent chemoradiotherapy, does consolidation durvalumab improve survival at 5 years? PACIFIC (713 patients randomized 2:1 to durvalumab 10 mg/kg every 2 weeks for 12 months or placebo): estimated 5-year overall survival 42.9% vs 33.4% (HR 0.72; 95% CI 0.59 to 0.89; median 47.5 vs 29.1 months) and 5-year progression-free survival 33.1% vs 19.0% (HR 0.55; 95% CI 0.45 to 0.68; median 16.9 vs 5.6 months). These were updated, exploratory analyses. Spigel DR, Faivre-Finn C, Gray JE, et al. J Clin Oncol. 2022. DOI: 10.1200/JCO.21.01308. PMID: 35108059. Questions: 1) Who was eligible after chemoradiotherapy? 2) What dose and duration of durvalumab? 3) What were the 5-year OS rates?",
-   "video_url": "https://drive.google.com/uc?id=1UJ46nOCyKlGgtmjqnfHeWBjBh2L0tHFI&export=download",
-   "posted": true,
-   "posted_at": "2026-12-19T16:47:13Z",
-   "message_id": 25
-  },
-  {
-   "id": "2026-12-19-laura-osimertinib-stage-iii-egfr-nsclc",
-   "caption": "In unresectable stage III EGFR-mutated NSCLC without progression during or after chemoradiotherapy, does osimertinib prolong progression-free survival? In LAURA (216 patients randomized to osimertinib, n=143, or placebo, n=73), median progression-free survival was 39.1 vs 5.6 months (HR 0.16; 95% CI 0.10 to 0.24; P<0.001), and 74% vs 22% were alive and progression free at 12 months. Interim overall survival (20% maturity): 36-month OS 84% vs 74% (HR 0.81; 95% CI 0.42 to 1.56). Grade 3 or higher adverse events: 35% vs 12%. Lu S, Kato T, Dong X, et al. N Engl J Med. 2024. DOI: 10.1056/NEJMoa2402614. PMID: 38828946. Questions: 1) Who was eligible? 2) What was median PFS in each group? 3) How mature was overall survival?",
-   "video_url": "https://drive.google.com/uc?id=1xp32VHQXijCES1fPuIh2Jr5JOM2a7VTQ&export=download",
-   "posted": true,
-   "posted_at": "2026-12-19T22:16:01Z",
-   "message_id": 27
-  },
-  {
-   "id": "2026-12-20-destiny-breast03-tdxd-vs-tdm1-long-term",
-   "caption": "In HER2-positive metastatic breast cancer previously treated with taxane and trastuzumab, does trastuzumab deruxtecan (T-DXd) beat trastuzumab emtansine (T-DM1) with longer follow-up? In DESTINY-Breast03 (261 patients on T-DXd 5.4 mg/kg vs 263 on T-DM1 3.6 mg/kg; median follow-up 41 months), median overall survival was 52.6 vs 42.7 months (HR 0.73; 95% CI 0.56 to 0.94), and median progression-free survival by investigator assessment was 29.0 vs 7.2 months (HR 0.30; 95% CI 0.24 to 0.38). All-grade interstitial lung disease or pneumonitis: 16.7% vs 3.4%, with no new grade 3 or higher instances. Cortés J, Hurvitz SA, Im SA, et al. Nat Med. 2024. DOI: 10.1038/s41591-024-03021-7. PMID: 38825627. Questions: 1) Who was eligible? 2) What were median OS and PFS in each group? 3) What lung toxicity needs watching?",
-   "video_url": "https://drive.google.com/uc?id=1zkC9upLAgY6ctbPRxYyrmJWiT6qOHB9C&export=download",
-   "posted": true,
-   "posted_at": "2026-12-20T04:16:02Z",
-   "message_id": 30
-  },
-  {
-   "id": "2026-12-20-flaura2-osimertinib-plus-chemotherapy-os",
-   "caption": "In EGFR-mutated advanced NSCLC not previously treated for advanced disease, does adding platinum-pemetrexed chemotherapy to first-line osimertinib improve overall survival? In FLAURA2 (557 patients: 279 osimertinib plus platinum-pemetrexed vs 278 osimertinib alone), median overall survival was 47.5 vs 37.6 months (HR for death 0.77; 95% CI 0.61 to 0.96; P = 0.02). Grade 3 or higher adverse events: 70% vs 34%; adverse events leading to osimertinib discontinuation: 12% vs 7%. Jänne PA, Planchard D, Kobayashi K, et al. N Engl J Med. 2026. DOI: 10.1056/NEJMoa2510308. PMID: 41104938. Questions: 1) Which EGFR mutations were eligible? 2) What was median OS in each group? 3) How did grade 3 or higher toxicity compare?",
-   "video_url": "https://drive.google.com/uc?id=1GWQoOhRcCuICSUC2n5bPT6I8AhPi5mYP&export=download",
-   "posted": true,
-   "posted_at": "2026-12-20T10:16:00Z",
-   "message_id": 32
-  },
-  {
-   "id": "2026-12-20-niagara-perioperative-durvalumab-bladder",
-   "caption": "In cisplatin-eligible muscle-invasive bladder cancer, does perioperative durvalumab added to neoadjuvant gemcitabine-cisplatin improve outcomes? NIAGARA (533 durvalumab vs 530 comparison): estimated event-free survival at 24 months 67.8% vs 59.8% (HR 0.68; 95% CI 0.56 to 0.82; P<0.001); overall survival at 24 months 82.2% vs 75.2% (HR 0.75; 95% CI 0.59 to 0.93; P = 0.01). Grade 3 or 4 treatment-related adverse events: 40.6% vs 40.9%. Powles T, Catto JWF, Galsky MD, et al. N Engl J Med. 2024. DOI: 10.1056/NEJMoa2408154. PMID: 39282910. Questions: 1) Who was eligible? 2) What were the 24-month EFS and OS rates? 3) How often was radical cystectomy performed?",
-   "video_url": "https://drive.google.com/uc?id=13VeP8vjTaZA2VghkuNSIGZGoyjfoW33E&export=download",
-   "posted": true,
-   "posted_at": "2026-12-20T10:43:56Z",
-   "message_id": 33
-  },
-  {
-   "id": "2026-12-20-keynote671-perioperative-pembrolizumab-5year",
-   "caption": "In resectable stage II, IIIA or IIIB (N2) NSCLC, does perioperative pembrolizumab still help at 5 years? KEYNOTE-671 (397 pembrolizumab vs 400 placebo; median time to data cut-off 60.4 months): 5-year event-free survival 49.9% vs 26.5% (HR 0.58; 95% CI 0.48 to 0.69); 5-year overall survival 64.6% vs 53.6% (HR 0.74; 95% CI 0.59 to 0.92). No detriment to health-related quality of life was identified; safety was consistent with known profiles. Wakelee H, Spicer JD, Gao S, et al. Ann Oncol. 2026. DOI: 10.1016/j.annonc.2026.08.005. PMID: 42628840. Questions: 1) Who was eligible? 2) What were 5-year EFS and OS? 3) How many adjuvant cycles were planned?",
-   "video_url": "https://drive.google.com/uc?id=1fVG9p7i70DupdBfceLP4TV7684Sw2AXx&export=download",
-   "posted": true,
-   "posted_at": "2026-12-20T16:16:00Z",
-   "message_id": 36
-  },
-  {
-   "id": "2026-12-20-keynote177-pembrolizumab-msi-high-colorectal",
-   "caption": "First-line MSI-H/dMMR metastatic colorectal cancer: pembrolizumab or chemotherapy? KEYNOTE-177 phase 3, 307 patients, median follow-up 32.4 months: median progression-free survival 16.5 vs 8.2 months (HR 0.60; 95% CI 0.45 to 0.80; P=0.0002); overall response 43.8% vs 33.1%. Grade 3 or higher treatment-related adverse events: 22% vs 66%. Overall survival data were still evolving at this second interim analysis. Andre T, Shiu KK, Kim TW, et al. N Engl J Med. 2020. DOI: 10.1056/NEJMoa2017699. PMID: 33264544. Questions: 1) Who was eligible? 2) What was median PFS in each arm? 3) Was overall survival mature?",
-   "video_url": "https://drive.google.com/uc?id=1sVBlh9f9e5vtHzzO0zeowI6B87alR2zB&export=download",
-   "posted": true,
-   "posted_at": "2026-12-20T22:16:00Z",
-   "message_id": 38
-  },
-  {
-   "id": "2026-12-21-keynote189-pembrolizumab-chemotherapy-nsclc",
-   "caption": "First-line metastatic nonsquamous NSCLC without EGFR/ALK mutations: add pembrolizumab to chemotherapy? KEYNOTE-189 phase 3, 616 patients, median follow-up 10.5 months: overall survival at 12 months 69.2% vs 49.4% (HR for death 0.49; 95% CI 0.38 to 0.64; P<0.001); median PFS 8.8 vs 4.9 months (HR 0.52; 95% CI 0.43 to 0.64; P<0.001). Grade 3 or higher adverse events: 67.2% vs 65.8%. Benefit was seen across all PD-L1 categories evaluated. Gandhi L, Rodriguez-Abreu D, Gadgeel S, et al. N Engl J Med. 2018. DOI: 10.1056/NEJMoa1801005. PMID: 29658856. Questions: 1) Who was eligible? 2) What was 12-month overall survival in each group? 3) Did PD-L1 category change the direction of benefit?",
-   "video_url": "https://drive.google.com/uc?id=1dcx0oSOSZPPkCxbJJilfbIZREymDNTg2&export=download",
-   "posted": true,
-   "posted_at": "2026-12-21T05:14:44Z",
-   "message_id": 41
-  },
-  {
-   "id": "2026-12-21-checkmate649-nivolumab-chemotherapy-gastric",
-   "caption": "First-line advanced gastric, gastro-oesophageal junction or oesophageal adenocarcinoma: add nivolumab to chemotherapy? CheckMate 649 phase 3, randomised, open-label, 1,581 patients with previously untreated, unresectable, non-HER2-positive disease. In PD-L1 CPS 5 or more: overall survival HR 0.71 (98.4% CI 0.59 to 0.86; p<0.0001) and progression-free survival HR 0.68 (98% CI 0.56 to 0.81; p<0.0001), minimum follow-up 12.1 months. Grade 3-4 treatment-related adverse events: 59% vs 44%. Janjigian YY, Shitara K, Moehler M, et al. Lancet. 2021. DOI: 10.1016/S0140-6736(21)00797-2. PMID: 34102137. Questions: 1) Who was eligible? 2) In which PD-L1 group were the primary endpoints assessed? 3) How did grade 3-4 treatment-related adverse events compare?",
-   "video_url": "https://drive.google.com/uc?id=118G6b9kn6nxyz4ppQwJZPTGfFzuK1QAG&export=download",
-   "posted": true,
-   "posted_at": "2026-12-21T10:16:01Z",
-   "message_id": 44
-  },
-  {
-   "id": "2026-12-21-checkmate274-adjuvant-nivolumab-urothelial",
-   "caption": "High-risk muscle-invasive urothelial carcinoma after radical surgery: adjuvant nivolumab? CheckMate 274 phase 3, double-blind, randomised, 709 patients: nivolumab 240 mg every 2 weeks for up to 1 year vs placebo. Median disease-free survival 20.8 vs 10.8 months; alive and disease-free at 6 months 74.9% vs 60.3% (HR 0.70; 98.22% CI 0.55 to 0.90; P<0.001). In PD-L1 1% or more: 74.5% vs 55.7% (HR 0.55; 98.72% CI 0.35 to 0.85; P<0.001). Grade 3 or higher treatment-related adverse events: 17.9% vs 7.2%. Bajorin DF, Witjes JA, Gschwend JE, et al. N Engl J Med. 2021. DOI: 10.1056/NEJMoa2034442. PMID: 34077643. Questions: 1) Who was eligible? 2) What were the two primary endpoint populations? 3) How did grade 3 or higher treatment-related events compare?",
-   "video_url": "https://drive.google.com/uc?id=1UuslCJNbJxPd9IkVJhoC9wgcdpctgFPz&export=download",
-   "posted": false
-  }
- ]
+  "channel": "@OncoDoc_Academy",
+  "note": "Video queue, separate from the card queue (posts.json). Posted at 01:15, 07:15, 13:15 and 19:15 Riyadh. Videos are 2-3 minutes, vertical 9:16. Caption max 1024 characters.",
+  "posts": [
+    {
+      "id": "2026-12-18-bedside-vbg-step-by-step",
+      "caption": "VBG step by step: pH first, then name the primary process, then check compensation, then always calculate the anion gap.\nEstimated PaCO2 = PvCO2 − 6 mm Hg; in metabolic acidosis, Winter's formula (1.5 × HCO3 + 8 ± 2) tells you whether a second disorder is hiding.\nTrap: do not judge oxygenation from a venous gas — an arterial gas is preferred for that question.\nSource: Berend K, de Vries APJ, Gans ROB. N Engl J Med. 2014. DOI: 10.1056/NEJMra1003327. PMID: 25295502.\nQuestions: 1) pH 7.30, PvCO2 31, HCO3 12 — what is the primary process? 2) Is compensation appropriate by Winter's formula? 3) Na 140, Cl 104, HCO3 12 — what is the anion gap, and what causes do you look for?",
+      "video": "videos/2026-12-18-bedside-vbg-step-by-step.mp4",
+      "posted": true,
+      "posted_at": "2026-12-17T22:43:13Z",
+      "message_id": 10
+    },
+    {
+      "id": "2026-12-17-basics-hallmarks-of-cancer",
+      "caption": "The hallmarks of cancer are six biological capabilities acquired during the multistep development of human tumors.\nTwo emerging hallmarks were added: reprogramming of energy metabolism and evading immune destruction, with genome instability and inflammation underneath.\nSource: Hanahan D, Weinberg RA. Hallmarks of Cancer: The Next Generation. Cell. 2011. DOI: 10.1016/j.cell.2011.02.013. PMID: 21376230.\nWhich hallmark does your next cancer drug target? Which hallmarks can the tumor still use to escape?",
+      "video": "videos/2026-12-17-basics-hallmarks-of-cancer.mp4",
+      "posted": true,
+      "posted_at": "2026-12-18T04:59:47Z",
+      "message_id": 11
+    },
+    {
+      "id": "2026-12-18-trials-hazard-ratio-confidence-interval",
+      "caption": "HR is a ratio of instantaneous event rates, not months gained: below 1 favours treatment when the event is death or progression.\nAlways read the 95% CI: does it include 1, and is it narrow enough to exclude a trivial effect?\nPair every relative effect with absolute benefit and toxicity before quoting a trial.\nSource: Spruance SL, Reid JE, Grace M, Samore M. Hazard ratio in clinical trials. Antimicrob Agents Chemother. 2004. DOI: 10.1128/AAC.48.8.2787-2792.2004. PMID: 15273082.\nQuestions: 1) A hypothetical HR for death is 0.70 — what exactly is 30% lower? 2) Why can HR 2 not be read as living twice as long? 3) What two things do you check in every CI?",
+      "video": "videos/2026-12-18-trials-hazard-ratio-confidence-interval.mp4",
+      "posted": true,
+      "posted_at": "2026-12-18T10:53:54Z",
+      "message_id": 13
+    },
+    {
+      "id": "2026-12-18-guideline-early-breast-cancer-workup",
+      "caption": "Early breast cancer (ESMO 2026, online ahead of print): classify by HR and HER2 status before discussing systemic therapy.\nCore needle biopsy with type, grade, ER, PgR, HER2 (FISH if equivocal) and Ki-67; PD-L1 does not guide treatment in early TNBC [I, E].\nSource: Trapani D, Brunt AM, Dawood S, et al. Ann Oncol. 2026. DOI: 10.1016/j.annonc.2026.11.003. PMID: 43085660.\nQuestions: 1) In whom can gene expression assays be recommended? 2) When is chest/abdominal staging imaging recommended?",
+      "video": "videos/2026-12-18-guideline-early-breast-cancer-workup.mp4",
+      "posted": true,
+      "posted_at": "2026-12-18T16:46:54Z",
+      "message_id": 15
+    },
+    {
+      "id": "2026-12-18-adaura-adjuvant-osimertinib-survival",
+      "caption": "After complete resection of EGFR-mutated stage IB–IIIA NSCLC, does adjuvant osimertinib improve survival? ADAURA: 5-year overall survival 88% vs 78% with placebo in stage IB–IIIA (HR for death 0.49; 95.03% CI 0.34–0.70), and 85% vs 73% in stage II–IIIA (HR 0.49; 95.03% CI 0.33–0.73). Treatment was osimertinib 80 mg once daily until recurrence, completion of 3 years, or a discontinuation criterion. Tsuboi M, Herbst RS, John T, et al. N Engl J Med. 2023. DOI: 10.1056/NEJMoa2304594. PMID: 37272535. Questions: 1) Which stages were included? 2) What was the absolute 5-year survival difference overall? 3) How long was treatment given?",
+      "video_url": "https://drive.google.com/uc?id=1me1Q9q2cdCjo5fb4FEFTR3dHWgHWz5_n&export=download",
+      "posted": true,
+      "posted_at": "2026-12-18T22:16:01Z",
+      "message_id": 16
+    },
+    {
+      "id": "2026-12-19-ev302-enfortumab-vedotin-pembrolizumab-urothelial",
+      "caption": "In previously untreated locally advanced or metastatic urothelial carcinoma, does enfortumab vedotin + pembrolizumab beat platinum-based chemotherapy? EV-302 (886 patients, randomized 1:1): median progression-free survival 12.5 vs 6.3 months (HR 0.45; 95% CI 0.38 to 0.54; P<0.001) and median overall survival 31.5 vs 16.1 months (HR 0.47; 95% CI 0.38 to 0.58; P<0.001), at median follow-up for survival of 17.2 months. Treatment-related grade 3 or higher adverse events: 55.9% vs 69.5%. Powles T, Valderrama BP, Gupta S, et al. N Engl J Med. 2024. DOI: 10.1056/NEJMoa2312117. PMID: 38446675. Questions: 1) What were the two primary end points? 2) How was the chemotherapy platinum chosen? 3) What was the median number of cycles in each group?",
+      "video_url": "https://drive.google.com/uc?id=1Y54n9tlouPDRti-t1_uCmBwExlbbdUt0&export=download",
+      "posted": true,
+      "posted_at": "2026-12-19T10:15:58Z",
+      "message_id": 21
+    },
+    {
+      "id": "2026-12-19-keynote522-perioperative-pembrolizumab-survival",
+      "caption": "In previously untreated stage II or III triple-negative breast cancer, does adding pembrolizumab to neoadjuvant chemotherapy and continuing it after surgery improve overall survival? KEYNOTE-522: estimated overall survival at 60 months was 86.6% (95% CI 84.0 to 88.8) with pembrolizumab-chemotherapy vs 81.7% (95% CI 77.5 to 85.2) with placebo-chemotherapy (P=0.002), at median follow-up 75.1 months. Adverse events were consistent with the established safety profiles of pembrolizumab and chemotherapy. Schmid P, Cortes J, Dent R, et al. N Engl J Med. 2024. DOI: 10.1056/NEJMoa2409932. PMID: 39282906. Questions: 1) Which stages were included? 2) What was the absolute difference at 60 months? 3) How many adjuvant cycles were given?",
+      "video_url": "https://drive.google.com/uc?id=1WFJtUHgSNefl7aT-vd9hySFOp_ayiKSR&export=download",
+      "posted": true,
+      "posted_at": "2026-12-19T16:16:00Z",
+      "message_id": 24
+    },
+    {
+      "id": "2026-12-19-pacific-durvalumab-stage-iii-nsclc-5year",
+      "caption": "In unresectable stage III NSCLC with no progression after concurrent chemoradiotherapy, does consolidation durvalumab improve survival at 5 years? PACIFIC (713 patients randomized 2:1 to durvalumab 10 mg/kg every 2 weeks for 12 months or placebo): estimated 5-year overall survival 42.9% vs 33.4% (HR 0.72; 95% CI 0.59 to 0.89; median 47.5 vs 29.1 months) and 5-year progression-free survival 33.1% vs 19.0% (HR 0.55; 95% CI 0.45 to 0.68; median 16.9 vs 5.6 months). These were updated, exploratory analyses. Spigel DR, Faivre-Finn C, Gray JE, et al. J Clin Oncol. 2022. DOI: 10.1200/JCO.21.01308. PMID: 35108059. Questions: 1) Who was eligible after chemoradiotherapy? 2) What dose and duration of durvalumab? 3) What were the 5-year OS rates?",
+      "video_url": "https://drive.google.com/uc?id=1UJ46nOCyKlGgtmjqnfHeWBjBh2L0tHFI&export=download",
+      "posted": true,
+      "posted_at": "2026-12-19T16:47:13Z",
+      "message_id": 25
+    },
+    {
+      "id": "2026-12-19-laura-osimertinib-stage-iii-egfr-nsclc",
+      "caption": "In unresectable stage III EGFR-mutated NSCLC without progression during or after chemoradiotherapy, does osimertinib prolong progression-free survival? In LAURA (216 patients randomized to osimertinib, n=143, or placebo, n=73), median progression-free survival was 39.1 vs 5.6 months (HR 0.16; 95% CI 0.10 to 0.24; P<0.001), and 74% vs 22% were alive and progression free at 12 months. Interim overall survival (20% maturity): 36-month OS 84% vs 74% (HR 0.81; 95% CI 0.42 to 1.56). Grade 3 or higher adverse events: 35% vs 12%. Lu S, Kato T, Dong X, et al. N Engl J Med. 2024. DOI: 10.1056/NEJMoa2402614. PMID: 38828946. Questions: 1) Who was eligible? 2) What was median PFS in each group? 3) How mature was overall survival?",
+      "video_url": "https://drive.google.com/uc?id=1xp32VHQXijCES1fPuIh2Jr5JOM2a7VTQ&export=download",
+      "posted": true,
+      "posted_at": "2026-12-19T22:16:01Z",
+      "message_id": 27
+    },
+    {
+      "id": "2026-12-20-destiny-breast03-tdxd-vs-tdm1-long-term",
+      "caption": "In HER2-positive metastatic breast cancer previously treated with taxane and trastuzumab, does trastuzumab deruxtecan (T-DXd) beat trastuzumab emtansine (T-DM1) with longer follow-up? In DESTINY-Breast03 (261 patients on T-DXd 5.4 mg/kg vs 263 on T-DM1 3.6 mg/kg; median follow-up 41 months), median overall survival was 52.6 vs 42.7 months (HR 0.73; 95% CI 0.56 to 0.94), and median progression-free survival by investigator assessment was 29.0 vs 7.2 months (HR 0.30; 95% CI 0.24 to 0.38). All-grade interstitial lung disease or pneumonitis: 16.7% vs 3.4%, with no new grade 3 or higher instances. Cortés J, Hurvitz SA, Im SA, et al. Nat Med. 2024. DOI: 10.1038/s41591-024-03021-7. PMID: 38825627. Questions: 1) Who was eligible? 2) What were median OS and PFS in each group? 3) What lung toxicity needs watching?",
+      "video_url": "https://drive.google.com/uc?id=1zkC9upLAgY6ctbPRxYyrmJWiT6qOHB9C&export=download",
+      "posted": true,
+      "posted_at": "2026-12-20T04:16:02Z",
+      "message_id": 30
+    },
+    {
+      "id": "2026-12-20-flaura2-osimertinib-plus-chemotherapy-os",
+      "caption": "In EGFR-mutated advanced NSCLC not previously treated for advanced disease, does adding platinum-pemetrexed chemotherapy to first-line osimertinib improve overall survival? In FLAURA2 (557 patients: 279 osimertinib plus platinum-pemetrexed vs 278 osimertinib alone), median overall survival was 47.5 vs 37.6 months (HR for death 0.77; 95% CI 0.61 to 0.96; P = 0.02). Grade 3 or higher adverse events: 70% vs 34%; adverse events leading to osimertinib discontinuation: 12% vs 7%. Jänne PA, Planchard D, Kobayashi K, et al. N Engl J Med. 2026. DOI: 10.1056/NEJMoa2510308. PMID: 41104938. Questions: 1) Which EGFR mutations were eligible? 2) What was median OS in each group? 3) How did grade 3 or higher toxicity compare?",
+      "video_url": "https://drive.google.com/uc?id=1GWQoOhRcCuICSUC2n5bPT6I8AhPi5mYP&export=download",
+      "posted": true,
+      "posted_at": "2026-12-20T10:16:00Z",
+      "message_id": 32
+    },
+    {
+      "id": "2026-12-20-niagara-perioperative-durvalumab-bladder",
+      "caption": "In cisplatin-eligible muscle-invasive bladder cancer, does perioperative durvalumab added to neoadjuvant gemcitabine-cisplatin improve outcomes? NIAGARA (533 durvalumab vs 530 comparison): estimated event-free survival at 24 months 67.8% vs 59.8% (HR 0.68; 95% CI 0.56 to 0.82; P<0.001); overall survival at 24 months 82.2% vs 75.2% (HR 0.75; 95% CI 0.59 to 0.93; P = 0.01). Grade 3 or 4 treatment-related adverse events: 40.6% vs 40.9%. Powles T, Catto JWF, Galsky MD, et al. N Engl J Med. 2024. DOI: 10.1056/NEJMoa2408154. PMID: 39282910. Questions: 1) Who was eligible? 2) What were the 24-month EFS and OS rates? 3) How often was radical cystectomy performed?",
+      "video_url": "https://drive.google.com/uc?id=13VeP8vjTaZA2VghkuNSIGZGoyjfoW33E&export=download",
+      "posted": true,
+      "posted_at": "2026-12-20T10:43:56Z",
+      "message_id": 33
+    },
+    {
+      "id": "2026-12-20-keynote671-perioperative-pembrolizumab-5year",
+      "caption": "In resectable stage II, IIIA or IIIB (N2) NSCLC, does perioperative pembrolizumab still help at 5 years? KEYNOTE-671 (397 pembrolizumab vs 400 placebo; median time to data cut-off 60.4 months): 5-year event-free survival 49.9% vs 26.5% (HR 0.58; 95% CI 0.48 to 0.69); 5-year overall survival 64.6% vs 53.6% (HR 0.74; 95% CI 0.59 to 0.92). No detriment to health-related quality of life was identified; safety was consistent with known profiles. Wakelee H, Spicer JD, Gao S, et al. Ann Oncol. 2026. DOI: 10.1016/j.annonc.2026.08.005. PMID: 42628840. Questions: 1) Who was eligible? 2) What were 5-year EFS and OS? 3) How many adjuvant cycles were planned?",
+      "video_url": "https://drive.google.com/uc?id=1fVG9p7i70DupdBfceLP4TV7684Sw2AXx&export=download",
+      "posted": true,
+      "posted_at": "2026-12-20T16:16:00Z",
+      "message_id": 36
+    },
+    {
+      "id": "2026-12-20-keynote177-pembrolizumab-msi-high-colorectal",
+      "caption": "First-line MSI-H/dMMR metastatic colorectal cancer: pembrolizumab or chemotherapy? KEYNOTE-177 phase 3, 307 patients, median follow-up 32.4 months: median progression-free survival 16.5 vs 8.2 months (HR 0.60; 95% CI 0.45 to 0.80; P=0.0002); overall response 43.8% vs 33.1%. Grade 3 or higher treatment-related adverse events: 22% vs 66%. Overall survival data were still evolving at this second interim analysis. Andre T, Shiu KK, Kim TW, et al. N Engl J Med. 2020. DOI: 10.1056/NEJMoa2017699. PMID: 33264544. Questions: 1) Who was eligible? 2) What was median PFS in each arm? 3) Was overall survival mature?",
+      "video_url": "https://drive.google.com/uc?id=1sVBlh9f9e5vtHzzO0zeowI6B87alR2zB&export=download",
+      "posted": true,
+      "posted_at": "2026-12-20T22:16:00Z",
+      "message_id": 38
+    },
+    {
+      "id": "2026-12-21-keynote189-pembrolizumab-chemotherapy-nsclc",
+      "caption": "First-line metastatic nonsquamous NSCLC without EGFR/ALK mutations: add pembrolizumab to chemotherapy? KEYNOTE-189 phase 3, 616 patients, median follow-up 10.5 months: overall survival at 12 months 69.2% vs 49.4% (HR for death 0.49; 95% CI 0.38 to 0.64; P<0.001); median PFS 8.8 vs 4.9 months (HR 0.52; 95% CI 0.43 to 0.64; P<0.001). Grade 3 or higher adverse events: 67.2% vs 65.8%. Benefit was seen across all PD-L1 categories evaluated. Gandhi L, Rodriguez-Abreu D, Gadgeel S, et al. N Engl J Med. 2018. DOI: 10.1056/NEJMoa1801005. PMID: 29658856. Questions: 1) Who was eligible? 2) What was 12-month overall survival in each group? 3) Did PD-L1 category change the direction of benefit?",
+      "video_url": "https://drive.google.com/uc?id=1dcx0oSOSZPPkCxbJJilfbIZREymDNTg2&export=download",
+      "posted": true,
+      "posted_at": "2026-12-21T05:14:44Z",
+      "message_id": 41
+    },
+    {
+      "id": "2026-12-21-checkmate649-nivolumab-chemotherapy-gastric",
+      "caption": "First-line advanced gastric, gastro-oesophageal junction or oesophageal adenocarcinoma: add nivolumab to chemotherapy? CheckMate 649 phase 3, randomised, open-label, 1,581 patients with previously untreated, unresectable, non-HER2-positive disease. In PD-L1 CPS 5 or more: overall survival HR 0.71 (98.4% CI 0.59 to 0.86; p<0.0001) and progression-free survival HR 0.68 (98% CI 0.56 to 0.81; p<0.0001), minimum follow-up 12.1 months. Grade 3-4 treatment-related adverse events: 59% vs 44%. Janjigian YY, Shitara K, Moehler M, et al. Lancet. 2021. DOI: 10.1016/S0140-6736(21)00797-2. PMID: 34102137. Questions: 1) Who was eligible? 2) In which PD-L1 group were the primary endpoints assessed? 3) How did grade 3-4 treatment-related adverse events compare?",
+      "video_url": "https://drive.google.com/uc?id=118G6b9kn6nxyz4ppQwJZPTGfFzuK1QAG&export=download",
+      "posted": true,
+      "posted_at": "2026-12-21T10:16:01Z",
+      "message_id": 44
+    },
+    {
+      "id": "2026-12-21-checkmate274-adjuvant-nivolumab-urothelial",
+      "caption": "High-risk muscle-invasive urothelial carcinoma after radical surgery: adjuvant nivolumab? CheckMate 274 phase 3, double-blind, randomised, 709 patients: nivolumab 240 mg every 2 weeks for up to 1 year vs placebo. Median disease-free survival 20.8 vs 10.8 months; alive and disease-free at 6 months 74.9% vs 60.3% (HR 0.70; 98.22% CI 0.55 to 0.90; P<0.001). In PD-L1 1% or more: 74.5% vs 55.7% (HR 0.55; 98.72% CI 0.35 to 0.85; P<0.001). Grade 3 or higher treatment-related adverse events: 17.9% vs 7.2%. Bajorin DF, Witjes JA, Gschwend JE, et al. N Engl J Med. 2021. DOI: 10.1056/NEJMoa2034442. PMID: 34077643. Questions: 1) Who was eligible? 2) What were the two primary endpoint populations? 3) How did grade 3 or higher treatment-related events compare?",
+      "video_url": "https://drive.google.com/uc?id=1UuslCJNbJxPd9IkVJhoC9wgcdpctgFPz&export=download",
+      "posted": false,
+      "slot": "2026-12-21T19:15:00+03:00"
+    }
+  ]
 }
