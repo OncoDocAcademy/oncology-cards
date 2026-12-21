@@ -1,4 +1,5 @@
 import base64, json, os, sys, time, uuid, urllib.request, urllib.error
+from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from verify_refs import verify_caption
@@ -8,9 +9,6 @@ TOKEN = os.environ.get('GITHUB_TOKEN', '')
 BOT = os.environ.get('TELEGRAM_BOT_TOKEN', '')
 CHAT = os.environ.get('TELEGRAM_CHAT', '@OncoDoc_Academy')
 
-if not BOT:
-    print('TELEGRAM_BOT_TOKEN secret is missing'); sys.exit(1)
-
 data = json.load(open('posts.json'))
 if isinstance(data, dict):
     posts = data.get('posts', [])
@@ -18,10 +16,23 @@ else:
     posts = data; data = {'channel': CHAT, 'posts': posts}
 
 # Queue order is file order: first entry not posted. (No Muse cards go in this queue; charter 4.1 #6.)
+# Optional "slot" is an ISO 8601 date-time with offset, e.g. 2026-12-21T16:15:00+03:00.
+# A missing or unparseable slot is due now (backward compatible). A future slot is
+# not due yet: exit 0 without sending, so the frequent cron runs are safe no-ops.
 entry = next((p for p in posts if not p.get('posted')), None)
 if not entry:
     print('no pending card'); sys.exit(0)
+raw_slot = entry.get('slot')
+if raw_slot:
+    try:
+        slot = datetime.fromisoformat(str(raw_slot).strip().replace('Z', '+00:00'))
+    except ValueError:
+        slot = None
+    if slot is not None and slot.tzinfo is not None and slot > datetime.now(timezone.utc):
+        print('next card not due yet:', entry.get('id'), 'slot', raw_slot); sys.exit(0)
 print('picked', entry.get('id'))
+if not BOT:
+    print('TELEGRAM_BOT_TOKEN secret is missing'); sys.exit(1)
 
 problems = verify_caption(entry.get('caption', ''))
 if problems:
