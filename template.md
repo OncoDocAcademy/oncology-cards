@@ -11,6 +11,13 @@ boxes are retired. The source rules and the verification gate below are unchange
 this way:
 oncology-cards/2026-12-21-tls-risk-stratification-rasburicase-mobile/.
 
+**Dated note, 2026-12-22 (rev 3, legibility pass):** Dr Ehab said the card lettering looked hazy
+("Hazy writings not comfortable to eyes."). Body text is now near-black `#111111` at weight 500,
+line-height 1.45-1.5, letter-spacing normal; title and panel headings `#000000`; source lines
+`#374151`; panels `#F5F5F7`, no shadow or gradient; PNG rendered sharp at 1440 px with no resampling
+or JPEG step. Full tokens in card-style.md. First card built this way:
+oncology-cards/2026-12-22-cdi-fidaxomicin-vancomycin-haematology/.
+
 ---
 
 ## 1. Intake
@@ -79,20 +86,21 @@ card-style.md.
 
 Ground and surfaces
 - Background: white `#FFFFFF`
-- Panels: light grey `#F4F5F7`, 30 px radius, no border, no shadow
+- Panels: `#F5F5F7`, 30 px radius, no border, no shadow, no gradient
 - Highlight panel: pale pink `#FBECEB`
 - Footer rule: 2 px `#D9DCE1`
 
 Type
-- Sans-serif throughout (Nimbus Sans or a Helvetica/Arial metric-compatible face)
+- Sans-serif throughout (Noto Sans first for the 500 weight, then Nimbus Sans or a Helvetica/Arial
+  metric-compatible face); never a condensed or light face
 - Kicker 30-33 px bold uppercase, red `#B3261E`, letter-spaced
-- Title 77-83 px bold, ink `#14181F`, line-height 1.05-1.08, two lines
-- Deck 36 px, body `#3D4550`
-- Panel heading: red number 41 px + bold title 47 px, ink
-- Body 36 px, line-height 1.30-1.34, ink `#14181F`, bold lead-ins
-- Panel source line 31 px, grey `#5C6572`
+- Title 77-83 px bold, `#000000`, line-height 1.05-1.08, letter-spacing normal, two lines
+- Deck 36 px, `#111111`, line-height 1.45
+- Panel heading: red number 41 px + bold title 47 px, `#000000`, letter-spacing normal
+- Body 36 px, weight 500, line-height 1.45-1.5, letter-spacing normal, `#111111`, bold lead-ins
+- Panel source line 31 px, `#374151`
 - Big number 140-150 px bold red with a 51 px unit
-- Footer citation and disclaimer 38 px (never below 38 px)
+- Footer citation and disclaimer 38 px (never below 38 px), line-height 1.45
 - Live rendered type only (real font files, drawn by the script). Never text baked into a generated
   image: spelling and numerals must be exact.
 
@@ -102,7 +110,8 @@ Accents
   second ground
 
 Layout
-- Canvas 1440 px wide, height free at about 9:19.5 (typically 3080-3120 px tall, one phone screen);
+- Canvas 1440 px wide, height free (about 9:19.5; 3080-3120 px tall before rev 3, now typically
+  3400-3800 px with the rev 3 line-height, one phone screen is not a hard limit);
   margins 77 px sides, 64 top, 56 bottom
 - One column. No tables wider than three columns, no forest plots, no whisker charts, no
   side-by-side boxes
@@ -121,6 +130,8 @@ Layout
   padding back before setting the final page height; check the PDF is one page.
 - Write the citation and the disclaimer as constants at the top of the script so they cannot drift
   between panels.
+- Export the PNG sharp: render the vector PDF directly at 1440 px wide (no downscale or resize), save
+  lossless PNG, never recompress via JPEG.
 - Render, then look at the result at full width: check for clipped descenders, overflowing panels,
   orphaned headings, wrapped source lines, and that the footer text is complete (not cut by the
   page end).
