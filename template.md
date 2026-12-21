@@ -188,5 +188,26 @@ DELIVERABLE: PNG path, audit list of any corrected labels, stated limits
 
 ---
 
+## 9. Caption and standard links footer
+
+Append this footer block verbatim as the last lines of every card and video caption, after a blank
+line. Copy it character for character; do not reword, reorder, shorten or drop a link.
+
+```
+Follow OncoDoc:
+Telegram: https://t.me/OncoDoc_Academy · https://t.me/VTE_PROPHYLAXIS · https://t.me/Jobs_adds
+WhatsApp: https://whatsapp.com/channel/0029Vb96eYy90x2uva4hAB37 · https://whatsapp.com/channel/0029Vb9zzDzGE56uGMzBiW29
+Instagram: https://www.instagram.com/oncodocacademy/ · https://www.instagram.com/notice_it_early/
+Facebook: https://www.facebook.com/1520984031100125 · https://www.facebook.com/1491948057335710
+```
+
+Every caption ends with the standard links footer (the block above); keep the whole caption within
+the platform limit — if it exceeds 1024 characters, shorten the prose, never the footer. The footer
+is 424 characters (426 with the blank line before it), so the takeaways, source and questions must
+fit in about 598 characters. Telegram's photo and video caption limit is 1024 characters; the
+repository validator refuses any queue entry over 1024, so an over-long caption blocks the post.
+
+---
+
 Educational summary template. The card it produces is not a clinical protocol and replaces neither
 the source paper nor local guidance.

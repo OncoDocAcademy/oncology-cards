@@ -81,3 +81,21 @@ what the evidence does not prove) are both present; the citation is complete eno
 to open the paper (authors, title, journal, year, volume, pages, DOI, PMID); the disclaimer is
 printed; the date verified is printed; no patient identifiers. The verification gate in
 template.md is unchanged and still runs before delivery.
+
+## Caption and standard links footer
+
+Append this footer block verbatim as the last lines of every card and video caption, after a blank
+line. Copy it character for character; do not reword, reorder, shorten or drop a link.
+
+```
+Follow OncoDoc:
+Telegram: https://t.me/OncoDoc_Academy · https://t.me/VTE_PROPHYLAXIS · https://t.me/Jobs_adds
+WhatsApp: https://whatsapp.com/channel/0029Vb96eYy90x2uva4hAB37 · https://whatsapp.com/channel/0029Vb9zzDzGE56uGMzBiW29
+Instagram: https://www.instagram.com/oncodocacademy/ · https://www.instagram.com/notice_it_early/
+Facebook: https://www.facebook.com/1520984031100125 · https://www.facebook.com/1491948057335710
+```
+
+Every caption ends with the standard links footer (the block above); keep the whole caption within
+the platform limit — if it exceeds 1024 characters, shorten the prose, never the footer. The footer
+is 424 characters (426 with the blank line before it), so the rest of the caption has about 598
+characters.
