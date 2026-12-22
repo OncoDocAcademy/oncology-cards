@@ -239,9 +239,11 @@
    "id": "2026-12-22-toripalimab-jupiter02-6year-npc",
    "caption": "Recurrent or metastatic nasopharyngeal carcinoma, first line: does adding toripalimab to gemcitabine-cisplatin still help at six years?\n\n- Median OS 64.8 v 33.7 months (HR 0.62, 95% CI 0.45-0.85; nominal P = .0027); 31.1-month gain; 289 randomised in the double-blind phase 3 JUPITER-02, cut-off 24 June 2025\n- 5-year OS 52.3% v 33.9%\n- EBV DNA clearance by cycle 3 (exploratory): 57.9% v 38.8%; clearance tracked longer median OS in both arms\n- QoL maintained; swallowing, social eating and social contact improved on the head and neck module (descriptive, not powered)\n- Mostly nonkeratinizing NPC in endemic Asian populations; OS key secondary endpoint, P values nominal\n\nChen QY, Chen D, Hu C, et al. First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study. J Clin Oncol. 2026 Dec 21. doi:10.1200/JCO-26-01366 · PMID 43222650. Lead from Oncology Updates.\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?export=download&id=1d8ndRY7eup13CtQmr619aNXLAVRj_oVm",
-   "posted": false,
+   "posted": true,
    "source": "updates",
-   "slot": "2026-12-22T22:15:00+03:00"
+   "slot": "2026-12-22T22:15:00+03:00",
+   "posted_at": "2026-12-22T19:16:18Z",
+   "message_id": 57
   },
   {
    "id": "2026-12-22-polo-maintenance-olaparib-germline-brca-pancreatic",
