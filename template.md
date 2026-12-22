@@ -1,22 +1,16 @@
-# Verified Clinical Infographic: Reusable Process Template (mobile-book edition)
+# Verified Clinical Infographic: Reusable Process Template (book-page edition)
 
-A repeatable method for turning a paper, trial report or teaching deck into a single tall PNG card
-whose numbers are sourced and whose labels are honest.
+A repeatable method for turning a paper, trial report or teaching deck into a fixed-size book
+page (SVG -> vector PDF + 300 dpi PNG) whose numbers are sourced and whose labels are honest.
 
-**Dated note, 2026-12-21 (rev 2 later same day):** the design section now follows the mobile-book
-style in card-style.md (version 2): 1440 px wide at about 9:19.5, white ground, red kicker, bold
-black title, numbered light-grey panels with bold lead-ins and a source line each, 36 px body type,
-and a 38 px citation and disclaimer. The old 1080 x 1350 dense sheet, forest plots and two-column
-boxes are retired. The source rules and the verification gate below are unchanged. First card built
-this way:
-oncology-cards/2026-12-21-tls-risk-stratification-rasburicase-mobile/.
-
-**Dated note, 2026-12-22 (rev 3, legibility pass):** Dr Ehab said the card lettering looked hazy
-("Hazy writings not comfortable to eyes."). Body text is now near-black `#111111` at weight 500,
-line-height 1.45-1.5, letter-spacing normal; title and panel headings `#000000`; source lines
-`#374151`; panels `#F5F5F7`, no shadow or gradient; PNG rendered sharp at 1440 px with no resampling
-or JPEG step. Full tokens in card-style.md. First card built this way:
-oncology-cards/2026-12-22-cdi-fidaxomicin-vancomycin-haematology/.
+**Dated note, 2026-12-22 (version 3, Dr Ehab's full card spec):** the design section now follows
+the book-page style in card-style.md (version 3): page 124.0 x 330.6 mm (351.5 x 937.1 pt), one
+column, body 11.0 pt minimum, panel headings 14.5 pt bold, titles 22 pt bold at ~2x leading,
+SVG per page converted to vector PDF, PNG preview at 300 dpi (1465 x 3905 px), "Page N of M" in
+every footer. The 1440 px mobile book (version 2 and its rev 3 pass) and the old 1080 x 1350
+sheet are retired. The source rules and the verification gate below are unchanged. First cards
+rebuilt this way: oncology-cards/2026-12-21-tls-risk-stratification-rasburicase-mobile/ and
+vte-cards/2026-12-20-vte-prophylaxis-ambulatory-khorana-mobile/.
 
 ---
 
@@ -28,7 +22,7 @@ Collect before any design work:
 - The audience: clinician, student or patient. This decides density and whether to keep trial names.
 - The job: summary of one paper, comparison of two strategies, teaching overview of a modality.
 - The style the person already likes, if a previous sheet exists. Match it rather than inventing a
-  new look. Current style: oncology-cards/card-style.md (mobile book).
+  new look. Current style: oncology-cards/card-style.md (version 3, book page).
 
 Output of this step: one sentence stating what the card must let the reader conclude, and one
 sentence stating what it must NOT claim.
@@ -59,82 +53,91 @@ Never carry a number forward from an earlier draft, a summary or memory. Re-read
 
 ---
 
-## 3. Content architecture (mobile-book)
+## 3. Content architecture (book page)
 
-A structure that works for one phone card, top to bottom:
+A structure that works for one card, top to bottom:
 
 1. Kicker: brand, specialty and topic.
-2. Title: the clinical question or decision in two bold lines.
+2. Title: the clinical question or decision, two lines at 22 pt bold with ~2x leading.
 3. Deck: the source, population and evidence grade or design.
-4. Optional number panel: the one number that decides the card, in pale pink, with the claim and
-   its grade beside it.
-5. Two to four numbered panels, each one idea: bold lead-in word or phrase, two to four short
-   items, source line at the foot. Put the deciding facts here and cut the rest.
+4. Optional stat band: the one number that decides the card, in its own band above the panels,
+   with the claim and its grade (55 pt hero number, or 30 pt for a normal stat), never beside text.
+5. Two to four numbered panels, each one idea: heading (14.5 pt bold) with its number, bold
+   lead-in items, source line at the foot (10.5 pt). Put the deciding facts here and cut the rest.
 6. "What this does not prove" / caveats and the source's strength of language, in the panels or
    in the footer note. Do not let the bottom line upgrade "may be considered".
-7. Footer: full citation, DOI and PMID, disclaimer, date verified.
+7. Footer: full citation, DOI and PMID, the AI-generated / not-medical-advice disclaimer, date
+   verified, and "Page N of M".
 
-A card carries one argument. If the content needs more than four panels to stay accurate, the card
-is too big: cut rows that do not decide the choice, or split the topic into two cards on two days.
+A card carries one argument. If the content needs more than four panels to stay accurate, cut
+rows that do not decide the choice, or split the topic into two cards on two days. If it runs
+past one page, let it flow and print "Page N of M" continuously; never shrink the type.
 
 ---
 
-## 4. Design system (mobile book)
+## 4. Design system (book page)
 
-Fixed tokens so every card in the series looks like a set. Full specification:
-card-style.md.
+Fixed tokens so every card in the series looks like a set. Full specification: card-style.md.
 
-Ground and surfaces
-- Background: white `#FFFFFF`
-- Panels: `#F5F5F7`, 30 px radius, no border, no shadow, no gradient
-- Highlight panel: pale pink `#FBECEB`
-- Footer rule: 2 px `#D9DCE1`
+Page and margins
+- Page 124.0 x 330.6 mm portrait = 351.5 x 937.1 pt; every page identical size
+- Margins 8 mm left/right (22.68 pt; 108 mm column; 98 mm usable inside a panel), 8 mm top and
+  bottom breathing room plus the footer band
+- Background white `#FFFFFF`
 
-Type
-- Sans-serif throughout (Noto Sans first for the 500 weight, then Nimbus Sans or a Helvetica/Arial
-  metric-compatible face); never a condensed or light face
-- Kicker 30-33 px bold uppercase, red `#B3261E`, letter-spaced
-- Title 77-83 px bold, `#000000`, line-height 1.05-1.08, letter-spacing normal, two lines
-- Deck 36 px, `#111111`, line-height 1.45
-- Panel heading: red number 41 px + bold title 47 px, `#000000`, letter-spacing normal
-- Body 36 px, weight 500, line-height 1.45-1.5, letter-spacing normal, `#111111`, bold lead-ins
-- Panel source line 31 px, `#374151`
-- Big number 140-150 px bold red with a 51 px unit
-- Footer citation and disclaimer 38 px (never below 38 px), line-height 1.45
-- Live rendered type only (real font files, drawn by the script). Never text baked into a generated
-  image: spelling and numerals must be exact.
+Panels and surfaces
+- Panels `#F4F6F8` (or white), fill only — edge open, no hairline border, no shadow, no gradient
+- Footer rule 0.8 pt `#D5DAE0` across the text column
+- Clear gap between stacked panels: 9 pt
 
-Accents
-- Red `#B3261E`, dark red `#7A1D17`, pink `#FBECEB`
-- Navy `#10294A` and terracotta `#A85C3F` only as small accents if needed; never a fill or a
-  second ground
+Type (Liberation Sans Regular + Bold, two weights, no italics)
+- Kicker 11 pt bold uppercase, accent, tracked +0.9 pt
+- Page title 22 pt bold (range 20-24), `#0D2B45`, leading 44 pt (~2x)
+- Deck 11.5 pt, `#1A1A1A`, line-height 1.45
+- Stat number 30 pt bold (hero 55 pt), accent; unit 15 pt bold; claim 11.5 pt `#0D2B45`
+- Panel heading 14.5 pt bold `#0D2B45` with its number 11.5 pt bold accent
+- Body 11.0 pt minimum (never under 10 pt anything readable), line-height 1.45, `#1A1A1A`, bold lead-ins
+- Source credits / panel source lines 10.5 pt, `#5A6470`, line-height 1.30
+- Footer citation and disclaimer 10.5 pt `#5A6470`; "Page N of M" 10.0 pt `#5A6470`
+- Live rendered type only (real font files, drawn by the script); never text baked into a
+  generated image
+
+Colour
+- Body `#1A1A1A`; headings `#0D2B45`; source credits `#5A6470`; panel `#F4F6F8`; rule `#D5DAE0`
+- One accent per specialty, 4.5:1 or better: oncology red `#B5121B` (VTE burgundy `#7F1D2D`)
+- Hard contrast floor 4.5:1 between every text colour and the fill behind it; the build script
+  asserts the pairs and refuses below 4.5
 
 Layout
-- Canvas 1440 px wide, height free (about 9:19.5; 3080-3120 px tall before rev 3, now typically
-  3400-3800 px with the rev 3 line-height, one phone screen is not a hard limit);
-  margins 77 px sides, 64 top, 56 bottom
-- One column. No tables wider than three columns, no forest plots, no whisker charts, no
-  side-by-side boxes
+- Single column, no side-by-side boxes; big stat block in its own band above the caption/body
+- Flow content runs downward with arrows (↓) between steps
+- Tables maximum two columns; anything wider becomes labelled rows
 - Intervals written as text: "RR 0.51 (0.34-0.67)"
-- Readable on a phone without pinch-zoom: if body text needs zooming, the type is too small
-- One image per queue entry; the GitHub queue takes one image_url, so do not plan a multi-image post
+- Footer on every page: "Page N of M" continuous; single card is "Page 1 of 1" plus the
+  citation/disclaimer above the rule on the final page
+- One image per queue entry; for a multi-page card the posting image is the stacked `card-all.png`
+
+Drawings and files
+- SVG generated per page (shapes, rules, text; no raster images), converted to vector PDF with
+  cairosvg (WeasyPrint on the same SVG when cairosvg is absent); fonts embedded, text extractable
+- `card.svg` (single page) or `card-p1.svg`, `card-p2.svg`, ...; `card.pdf`; 300 dpi PNG preview
+  `card.png` (page 1, 1465 x 3905 px), `card-p2.png`..., `card-all.png` when multi-page
 
 ---
 
 ## 5. Build
 
-- Generate with a script (HTML + render-pdf + pypdfium2, or Pillow or equivalent, drawn shapes and
-  live type). Keep the script: every later revision is a rerun, not a redraw.
+- Generate with a script you keep: `build.py` + `cardkit.py` in the card folder (SVG generated
+  by the script, converted to PDF, rasterised with pypdfium2 at 300 dpi). Every later revision
+  is a rerun, not a redraw.
 - One function per panel type so a section can be reordered or dropped without touching the rest.
-- With a white ground, the "last non-white pixel" scan stops at the last ink, so add the bottom
-  padding back before setting the final page height; check the PDF is one page.
-- Write the citation and the disclaimer as constants at the top of the script so they cannot drift
-  between panels.
-- Export the PNG sharp: render the vector PDF directly at 1440 px wide (no downscale or resize), save
-  lossless PNG, never recompress via JPEG.
-- Render, then look at the result at full width: check for clipped descenders, overflowing panels,
-  orphaned headings, wrapped source lines, and that the footer text is complete (not cut by the
-  page end).
+- Write the citation and the disclaimer as constants at the top of the script so they cannot
+  drift between panels. The disclaimer states the card is AI-generated and not medical advice.
+- Check the PDF is one page per intended page, every page 351.5 x 937.1 pt, with fonts embedded
+  and text extractable; check the PNG is 1465 x 3905 px per page and lossless.
+- Render, then look at the result at full width and at phone size: check clipped descenders,
+  overflowing panels, orphaned headings, wrapped source lines, the footer citation complete, the
+  page number right, and the contrast check passing.
 
 ---
 
@@ -157,9 +160,11 @@ Run each printed claim back against the source table from step 2:
 - [ ] Caveats present in the source (exclusions, trial-level data, heterogeneity, publication bias)
       appear somewhere on the card or in the footer note
 - [ ] Citation verified, with the date verified stated
-- [ ] Disclaimer printed; no patient identifiers, no institution-internal data, no watermarks
-- [ ] Render checked at phone size: no clipping, footer complete, body at least 36 px and citation
-      and disclaimer at least 38 px at 1440 wide, one page
+- [ ] Disclaimer printed (AI-generated, not medical advice); no patient identifiers, no
+      institution-internal data, no watermarks
+- [ ] Render checked at phone size: no clipping, footer complete, body at least 11.0 pt, source
+      lines 10.5 pt, footer 10.5/10.0 pt, title 20-24 pt, contrast check passed, every page
+      351.5 x 937.1 pt, "Page N of M" correct, SVG/PDF vector with text extractable
 
 Failure modes this checklist exists to catch, from real revisions:
 
@@ -175,7 +180,8 @@ Failure modes this checklist exists to catch, from real revisions:
 ## 7. Delivery
 
 - Send the PNG with a short message that leads with the headline finding, then the correction list
-  if this was an audit, then the caveats.
+  if this was an audit, then the caveats. For a multi-page card send the stacked `card-all.png`
+  or the pages in order.
 - State plainly what was verified and what could not be.
 - Keep the file path stable across revisions so the person's existing copy is replaced rather than
   multiplied.
@@ -192,10 +198,10 @@ SOURCE: path or DOI, full text available: yes or abstract only
 JOB: one sentence, what the reader must be able to conclude
 MUST NOT CLAIM: one sentence
 AUDIENCE: clinician or student or patient
-STRUCTURE: kicker, title, deck, optional number panel, 2-4 numbered panels, footer
-STYLE: the token block in section 4, 1440 px wide portrait, white ground, live type
+STRUCTURE: kicker, title, deck, optional stat band, 2-4 numbered panels, footer
+STYLE: the token block in section 4, page 124.0 x 330.6 mm (351.5 x 937.1 pt), SVG -> PDF, 300 dpi PNG
 VERIFICATION: every number traced to a page or table of the source; audit list returned with the file
-DELIVERABLE: PNG path, audit list of any corrected labels, stated limits
+DELIVERABLE: PNG path, PDF path, audit list of any corrected labels, stated limits
 
 ---
 
