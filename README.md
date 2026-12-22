@@ -38,4 +38,4 @@ Every caption ends with this links footer; keep the whole caption within the pla
 - `.github/scripts/post_next.py`, `post_next_video.py`, `validate_queues.py`, `verify_refs.py` — posting and checks
 - `posts.json` — card queue; `video-posts.json` — video queue
 - `cards/` and `videos/` — media files
-- `card-style.md` — oncology card house style, version 2 (mobile book, 1440 px); `template.md` — fill-in template and caption footer
+- `card-style.md` — oncology card house style, version 3 (book page, 124.0 x 330.6 mm, SVG -> PDF, 300 dpi PNG); `template.md` — fill-in template and caption footer
