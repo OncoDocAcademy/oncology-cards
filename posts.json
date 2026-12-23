@@ -278,9 +278,11 @@
    "id": "2026-12-22-profound-olaparib-mcrpc-overall-survival",
    "caption": "Metastatic castration-resistant prostate cancer with BRCA1, BRCA2 or ATM alteration, progressed on a next-generation hormonal agent: olaparib or enzalutamide/abiraterone? PROfound phase 3, open-label: 387 randomised 2:1 (256 vs 131); cohort A n=245. Median overall survival in cohort A 19.1 vs 14.7 months (HR 0.69; 95% CI 0.50 to 0.97; P=0.02), despite 66% of control patients crossing over to olaparib. Cohort B median OS 14.1 vs 11.5 months; overall 17.3 vs 14.0 months. Hussain M, Mateo J, Fizazi K, et al. N Engl J Med. 2020;383(24):2345-2357. DOI: 10.1056/NEJMoa2022485. PMID: 32955174. Questions: 1) Which genes defined cohort A? 2) How many control patients crossed over?\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?id=1H4rND2F9Q29Ux6-u1dNDjgls6Yefr1H-&export=download",
-   "posted": false,
+   "posted": true,
    "source": "muse",
-   "slot": "2026-12-23T22:15:00+03:00"
+   "slot": "2026-12-23T22:15:00+03:00",
+   "posted_at": "2026-12-23T19:16:14Z",
+   "message_id": 65
   },
   {
    "id": "2026-12-23-ctdna-guided-stage2-colon",
