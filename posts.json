@@ -259,9 +259,11 @@
    "id": "2026-12-22-young-boost-10year-breast-boost",
    "caption": "Young Boost: in women aged 50 or younger after lumpectomy and whole-breast irradiation (50 Gy in 25 fractions), a 26 Gy boost vs 16 Gy cut 10-year local recurrence to 2.8% vs 4.4% (sHR 0.61, 0.39-0.96; p=0.032) — but moderate-to-severe fibrosis was 48% vs 27% (p<0.0001), rib pain 43% vs 35% and rib fractures 6.9% vs 3.2%. 2,421 randomised; median follow-up 11.7 years. Authors: findings do not support routine boost dose escalation; weigh local control against long-term toxicity. Abstract-only. Bosma SCJ, et al. Lancet Oncol. 2026 Dec 21. doi:10.1016/S1470-2045(26)00518-8 · PMID 43223208.\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?export=download&id=13GhKI7hdLkQW3rmC4qrTSglUu241A00z",
-   "posted": false,
+   "posted": true,
    "source": "discovery",
-   "slot": "2026-12-23T10:15:00+03:00"
+   "slot": "2026-12-23T10:15:00+03:00",
+   "posted_at": "2026-12-23T07:16:13Z",
+   "message_id": 61
   },
   {
    "id": "2026-12-22-adjuvant-atezolizumab-dmmr-colon-cancer",
