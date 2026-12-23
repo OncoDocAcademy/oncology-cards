@@ -269,8 +269,10 @@
    "id": "2026-12-22-adjuvant-atezolizumab-dmmr-colon-cancer",
    "caption": "Stage III dMMR colon cancer after resection: adding atezolizumab to 6 months of mFOLFOX6, then continuing atezolizumab to 12 months total, improved 3-year DFS to 86.3% vs 76.2% with mFOLFOX6 alone (HR 0.50, 95% CI 0.35-0.73; P=0.0002; n=712). No OS difference yet (5-year 89.7% vs 87.9%, HR 0.90, 0.55-1.47; P=0.6787); grade 3-4 AEs 84.1% vs 71.9%, 2 vs 0 treatment-related deaths. Exploratory: DFS gain only with >6 mFOLFOX6 cycles (HR 0.41, 0.27-0.64). NCCN 3.2026 preferred with FOLFOX or CAPEOX. Sinicrope FA, et al. N Engl J Med. 2026;394(12):1155-66. doi:10.1056/NEJMoa2507874; PMID 41880612.\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?export=download&id=1TP5ECxVc-gNOMbld6MLyOp_E247ML48B",
-   "posted": false,
-   "slot": "2026-12-23T16:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-23T16:15:00+03:00",
+   "posted_at": "2026-12-23T13:16:16Z",
+   "message_id": 63
   },
   {
    "id": "2026-12-22-profound-olaparib-mcrpc-overall-survival",
