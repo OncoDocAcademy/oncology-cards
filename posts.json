@@ -44,7 +44,7 @@
   {
    "id": "2026-12-18-dynamic-ctdna-stage-ii-colon",
    "caption": "Can ctDNA guide adjuvant chemotherapy in stage II colon cancer? In DYNAMIC (455 patients, 2:1 randomization; median follow-up 37 months), chemotherapy use was 15% with ctDNA-guided management vs 28% with standard management. Two-year recurrence-free survival was 93.5% vs 92.4% (absolute difference 1.1 percentage points; 95% CI -4.1 to 6.2), and ctDNA-guided management was noninferior. A ctDNA-positive result at 4 or 7 weeks after surgery prompted chemotherapy; ctDNA-negative patients were not treated. Tie J, Cohen JD, Lahouel K, et al. N Engl J Med. 2022. DOI: 10.1056/NEJMoa2200075. PMID: 35657320. Questions: 1) When was ctDNA tested? 2) Who received chemotherapy in the ctDNA-guided group?",
-   "image_url": "https://drive.google.com/uc?id=153INbjoDTDKUS47rvgHZBdNGjYIJlOq9&export=download",
+   "image_url": "https://drive.google.com/uc?id=153INbjoDTTKUS47rvgHZBdNGjYIJlOq9&export=download",
    "posted": true,
    "source": "muse",
    "posted_at": "2026-12-19T01:16:13Z",
@@ -284,6 +284,14 @@
    "image_url": "https://drive.google.com/uc?export=download&id=1ky1CIzsqatLCBJfTPJg9FQE6jCBjp4Go",
    "posted": false,
    "slot": "2026-12-24T04:15:00+03:00"
+  },
+  {
+   "id": "2026-12-23-celestimo-mosunetuzumab-lenalidomide-fl",
+   "caption": "Relapsed or refractory follicular lymphoma after ≥1 prior line: replace rituximab with mosunetuzumab in the lenalidomide doublet?\n\n- PFS HR 0.70 (95% CI 0.51-0.96; p=0.027); median not reached vs 41.1 months; 36-month PFS 64.0% vs 54.7%; 404 randomised, median follow-up 42.9 months\n- ORR 93.1% vs 76.5%; complete response 88.2% vs 64.0% (both p<0.0001)\n- Overall survival immature: HR 0.94 (0.58-1.51; p=0.78)\n- Grade ≥3 AEs 78% vs 65%; grade 3-4 infections 35% vs 17%; CRS 39%, all resolved; fatal AEs 6% vs 5%\n- Open-label; COVID-19-era enrolment; no head-to-head vs triplet regimens\n\nMorschhauser F, et al. Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO). Lancet. 2026 Dec 15. doi:10.1016/S0140-6736(26)02364-0 · PMID 43192597. Lead from Oncology Updates.\n\nAll links: https://oncodocacademy.github.io/",
+   "image_url": "https://drive.google.com/uc?export=download&id=1jR3-trva6l3WMbCjKtB5dvr6Fl58YIk2",
+   "posted": false,
+   "source": "updates",
+   "slot": "2026-12-24T10:15:00+03:00"
   }
  ]
 }
