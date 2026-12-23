@@ -210,6 +210,13 @@
    "slot": "2026-12-23T19:15:00+03:00",
    "posted_at": "2026-12-23T16:16:02Z",
    "message_id": 64
+  },
+  {
+   "id": "2026-12-23-keynote048-pembrolizumab-hnscc-5year",
+   "caption": "Recurrent or metastatic head and neck squamous cell carcinoma: does the first-line pembrolizumab benefit last at 5 years? KEYNOTE-048, 882 participants. Pembrolizumab alone vs EXTREME: OS HR 0.61 (95% CI 0.46 to 0.81) at PD-L1 CPS 20 or more, 0.74 (0.61 to 0.89) at CPS 1 or more. Pembrolizumab plus chemotherapy: HR 0.72 (0.60 to 0.86) in the total population. 5-year OS 14.4% vs 6.5% (alone) and 16.0% vs 5.2% (with chemotherapy). Tahara M, Greil R, Rischin D, et al. Eur J Cancer. 2025;221:115395. DOI: 10.1016/j.ejca.2025.115395. PMID: 40262400. Questions: 1) What was the 5-year overall survival with pembrolizumab plus chemotherapy? 2) In which CPS groups did pembrolizumab alone keep a longer median OS?\n\nAll links: https://oncodocacademy.github.io/",
+   "video_url": "https://drive.google.com/uc?id=1LYYbKnHbgHx7HcYWGCbhk9CzewBt4vUS&export=download",
+   "posted": false,
+   "slot": "2026-12-24T01:15:00+03:00"
   }
  ]
 }
