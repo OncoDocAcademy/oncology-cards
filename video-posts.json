@@ -219,6 +219,13 @@
    "slot": "2026-12-24T01:15:00+03:00",
    "posted_at": "2026-12-23T22:16:15Z",
    "message_id": 66
+  },
+  {
+   "id": "2026-12-24-alina-adjuvant-alectinib-alk-nsclc",
+   "caption": "Resected ALK-positive NSCLC: does adjuvant alectinib beat platinum chemotherapy? ALINA, 257 patients. Stage II-IIIA alive and disease-free at 2 years: 93.8% with alectinib vs 63.0% with chemotherapy; HR for recurrence or death 0.24 (95% CI 0.13 to 0.45). CNS disease-free survival HR 0.22 (0.08 to 0.58). Overall survival data were immature; no unexpected safety findings. Wu YL, Dziadziuszko R, Ahn JS, et al. N Engl J Med. 2024;390(14):1265-1276. DOI: 10.1056/NEJMoa2310532. PMID: 38598794. Questions: 1) What were the 2-year disease-free rates in stage II-IIIA disease? 2) Was overall survival mature?\n\nAll links: https://oncodocacademy.github.io/",
+   "video_url": "https://drive.google.com/uc?id=1Dz6r8eQL3DV4zgx7NiQmO_P4fgHs2o7l&export=download",
+   "posted": false,
+   "slot": "2026-12-24T07:15:00+03:00"
   }
  ]
 }
