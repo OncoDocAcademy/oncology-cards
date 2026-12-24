@@ -242,8 +242,10 @@
    "id": "2026-12-24-impower010-adjuvant-atezolizumab-5year-nsclc",
    "caption": "Resected stage IB-IIIA NSCLC after platinum chemotherapy: at 5 years, who still benefits from adjuvant atezolizumab? IMpower010, 1,005 patients. Disease-free survival HR 0.85 in the ITT population (P=0.07, significance boundary not crossed), but 0.70 in stage II-IIIA with PD-L1 on 1% or more of tumour cells, and 0.48 where PD-L1 was 50% or more. Overall survival HR 0.77 in the PD-L1 1%-or-more group; OS was not formally tested and remains immature. No new safety signals. Felip E, Altorki N, Zhou C, et al. J Clin Oncol. 2025;43(21):2343-2349. DOI: 10.1200/JCO-24-01681. PMID: 40446184. Questions: 1) In which population was the DFS benefit greatest? 2) Why could overall survival not be formally tested?\n\nAll links: https://oncodocacademy.github.io/",
    "video_url": "https://drive.google.com/uc?id=1YCVdTQaey4IKh0TW7VY8IKmkupUC2-1H&export=download",
-   "posted": false,
-   "slot": "2026-12-24T19:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-24T19:15:00+03:00",
+   "posted_at": "2026-12-24T16:16:00Z",
+   "message_id": 72
   }
  ]
 }
