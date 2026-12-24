@@ -251,8 +251,10 @@
    "id": "2026-12-24-keynote590-pembrolizumab-chemotherapy-esophageal-5year",
    "caption": "Advanced oesophageal cancer, first line: does adding pembrolizumab to chemotherapy still help at 5 years? KEYNOTE-590, 749 patients, median follow-up 58.8 months. Median overall survival 12.3 vs 9.8 months (HR 0.72); 5-year survival 10.6% vs 3.0% — more than tripled, say the authors. Median PFS 6.3 vs 5.8 months (HR 0.64); 5-year PFS 5.5% vs 0%. Grade 3 or higher treatment-related adverse events 71.9% vs 67.6%, no new safety signals. No formal hypothesis testing in this follow-up. Metges JP, Kato K, Sun JM, et al. ESMO Open. 2025;10(12):105854. DOI: 10.1016/j.esmoop.2025.105854. PMID: 41259897. Questions: 1) What were the 5-year survival rates? 2) In which PD-L1 group do the authors support this as standard?\n\nAll links: https://oncodocacademy.github.io/",
    "video_url": "https://drive.google.com/uc?id=1PilOHgd9pnUk7zv9PYbLtlVCu5yQ-wkq&export=download",
-   "posted": false,
-   "slot": "2026-12-25T01:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-25T01:15:00+03:00",
+   "posted_at": "2026-12-24T22:16:02Z",
+   "message_id": 74
   }
  ]
 }
