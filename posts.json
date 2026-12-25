@@ -362,6 +362,14 @@
    "image_url": "https://drive.google.com/uc?export=download&id=1HZ48cPYYpZfjVRo1UPRbsPPFLt4L1zNn",
    "posted": false,
    "slot": "2026-12-26T04:15:00+03:00"
+  },
+  {
+   "id": "2026-12-25-esmo-her2-mutant-nsclc-sevabertinib-zongertinib",
+   "caption": "HER2-mutant metastatic NSCLC, first line: ESMO Living Guideline v1.4 (Nov 2026) recommends sevabertinib or zongertinib for HER2 TKD mutations [III, A; FDA approved, not EMA approved].\n\n- If unavailable or no HER2 TKD mutation: platinum-based doublet chemotherapy (PBC) with or without immune checkpoint inhibitors [IV, B]\n- After progression: trastuzumab deruxtecan can be recommended after first-line therapy [III, B; ESMO-MCBS v2.0 score 3]\n- Non-squamous, HER2 TKD mutation after prior systemic therapy: sevabertinib [MCBS 2] or zongertinib [MCBS 3] could be recommended [III, B]\n- Current version checked 25 Dec 2026; update published 18 Nov 2026\n\nHendriks LEL, Passaro A, Popat S, Reck M. Updated treatment recommendations for systemic treatment: from the ESMO oncogene-addicted metastatic non-small-cell lung cancer Living Guideline. Ann Oncol. 2026 Nov 18. doi:10.1016/j.annonc.2026.10.1291; PMID 43051368. Lead from Oncology Updates.\n\nAll links: https://oncodocacademy.github.io/",
+   "image_url": "https://drive.google.com/uc?export=download&id=1HdUZTMR-OmxlLD6H1wjJMO2o-stRfR2I",
+   "posted": false,
+   "source": "updates",
+   "slot": "2026-12-26T10:15:00+03:00"
   }
  ]
 }
