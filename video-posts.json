@@ -282,6 +282,13 @@
    "slot": "2026-12-25T19:15:00+03:00",
    "posted_at": "2026-12-25T16:16:01Z",
    "message_id": 80
+  },
+  {
+   "id": "2026-12-25-adriatic-durvalumab-limited-stage-sclc",
+   "caption": "Limited-stage SCLC after chemoradiation: does consolidation durvalumab prolong survival? ADRIATIC, 730 patients (264 vs 266; tremelimumab arm blinded).\n- Median OS 55.9 vs 33.4 months (HR 0.73, 98.321% CI 0.54-0.98, P=0.01); median PFS 16.6 vs 9.2 months (HR 0.76, P=0.02).\n- Grade 3-4 events 24.4% vs 24.2%; discontinuation 16.4% vs 10.6%; grade 3-4 pneumonitis/radiation pneumonitis 3.1% vs 2.6%.\n- FDA approved 4 Dec 2024; latest OS report verified current 2026-12-25, no superseding update.\nCheng Y, Spigel DR, Cho BC, et al. N Engl J Med. 2024;391(14):1313-1327. DOI: 10.1056/NEJMoa2404873. PMID: 39268857.\nQuestions: 1) What were median OS and PFS in each group? 2) Which toxicity needs closest watching?\n\nAll links: https://oncodocacademy.github.io/",
+   "video_url": "https://drive.google.com/uc?id=1Zc-2hLTRj1xb5yfB8zlxIgUkaSMaR0nE&export=download",
+   "posted": false,
+   "slot": "2026-12-26T01:15:00+03:00"
   }
  ]
 }
