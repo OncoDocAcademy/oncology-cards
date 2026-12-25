@@ -388,6 +388,13 @@
    "posted": false,
    "source": "discovery",
    "slot": "2026-12-27T04:15:00+03:00"
+  },
+  {
+   "id": "2026-12-25-psma-pet-prostate-staging",
+   "caption": "Prostate cancer staging: EAU 2026 recommends PSMA PET/CT, if available, for metastatic screening in high-risk localised or locally advanced disease (strong) and for unfavourable intermediate-risk disease to increase accuracy (weak); no additional imaging for low-risk or favourable intermediate-risk disease (strong). ESMO 2026 allows PSMA-PET-CT for unfavourable intermediate to very-high-risk disease [I, B] as the highest-accuracy test, but it has not been shown to improve clinical outcomes, and negative conventional imaging with PSMA-positive lesions should not deny local treatment [I, B]. In proPSMA (n=302), accuracy was 92% vs 65% for CT + bone scan (+27%, 95% CI 23-31). Limits: nodal sensitivity 0.40 (0.34-0.46) vs RP + PLND; small nodes may be missed. Cornford P, et al. Eur Urol 2026;90:254-69; Walz J, et al. Ann Oncol 2026;37:453-69; Hofman MS, et al. Lancet 2020;395:1208-16.\n\nAll links: https://oncodocacademy.github.io/",
+   "image_url": "https://drive.google.com/uc?export=download&id=183C1kpKldycsVMT3i5_T7E-aUwQi2A0e",
+   "posted": false,
+   "slot": "2026-12-26T22:15:00+03:00"
   }
  ]
 }
