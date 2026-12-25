@@ -264,6 +264,13 @@
    "slot": "2026-12-25T07:15:00+03:00",
    "posted_at": "2026-12-25T04:16:03Z",
    "message_id": 76
+  },
+  {
+     "id": "2026-12-25-inavo120-inavolisib-pik3ca-breast-os",
+     "caption": "PIK3CA-mutated, HR-positive, HER2-negative advanced breast cancer relapsing during/within 12 months of adjuvant endocrine therapy: INAVO120 final overall survival. Inavolisib + palbociclib-fulvestrant vs placebo + palbociclib-fulvestrant (325 patients): median OS 34.0 vs 27.0 months (HR 0.67, 95% CI 0.48-0.94, P=0.02); updated median PFS 17.2 vs 7.3 months (HR 0.42); response 62.7% vs 28.0%. Hyperglycemia 63.4% vs 13.5% (grade 3-4: 6.8% vs 0%); discontinuation for adverse events 6.8% vs 0.6%. Final OS analysis, verified 2026-12-25. Jhaveri KL, Im SA, Saura C, et al. N Engl J Med. 2025;393(2):151-161. DOI: 10.1056/NEJMoa2501796. PMID: 40454641. Questions: 1) What was median OS in each group? 2) Which toxicity needs closest monitoring?\n\nAll links: https://oncodocacademy.github.io/",
+     "video_url": "https://drive.google.com/uc?id=1LZGD4SD2sExmTJ5TA7hJ1YF9myhZcNJu&export=download",
+     "posted": false,
+     "slot": "2026-12-25T13:15:00+03:00"
   }
  ]
 }
