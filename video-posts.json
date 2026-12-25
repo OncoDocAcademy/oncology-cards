@@ -260,8 +260,10 @@
    "id": "2026-12-25-polarix-polatuzumab-vedotin-dlbcl",
    "caption": "Previously untreated DLBCL, IPI 2 to 5: can replacing vincristine with polatuzumab vedotin beat R-CHOP? POLARIX, 879 patients, median follow-up 28.2 months. Two-year progression-free survival 76.7% vs 70.2% (HR 0.73, P=0.02). Two-year overall survival did not differ significantly: 88.7% vs 88.6% (HR 0.94). Complete response 78.0% vs 74.0% (P=0.16); safety profile similar, peripheral neuropathy 52.9% vs 53.9%. Tilly H, Morschhauser F, Sehn LH, et al. N Engl J Med. 2022;386(4):351-363. DOI: 10.1056/NEJMoa2115304. PMID: 34904799. Questions: 1) What was the 2-year PFS in each group? 2) Did overall survival differ significantly?\n\nAll links: https://oncodocacademy.github.io/",
    "video_url": "https://drive.google.com/uc?id=1Q_SqO1fDS3a7HBJImmuLP6QKJ3jUvDwc&export=download",
-   "posted": false,
-   "slot": "2026-12-25T07:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-25T07:15:00+03:00",
+   "posted_at": "2026-12-25T04:16:03Z",
+   "message_id": 76
   }
  ]
 }
