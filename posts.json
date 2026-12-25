@@ -370,6 +370,14 @@
    "posted": false,
    "source": "updates",
    "slot": "2026-12-26T10:15:00+03:00"
+  },
+  {
+   "id": "2026-12-24-oracle-organoid-guided-pancreatic",
+   "caption": "Resected pancreatic cancer: does organoid-guided adjuvant chemotherapy improve survival?\n\n- ORACLE randomised phase 2, single centre, 240 of 564 screened: median DFS 23.5 vs 18.2 months (HR 0.69, 95% CI 0.49-0.97; p=0.031)\n- Median OS not reached vs 32.1 months (HR 0.49, 0.30-0.79; p=0.0027); 1-year DFS 78% vs 64%\n- Grade 3-4 adverse events 50% vs 53%; no treatment-related deaths\n- Open-label, exploratory, one centre; longer follow-up and multicentre validation needed\n\nShi X, et al. Lancet Oncol. 2026 Dec 23. doi:10.1016/S1470-2045(26)00558-9 · PMID 43233992. Abstract only.\n\nAll links: https://oncodocacademy.github.io/",
+   "image_url": "https://drive.google.com/uc?export=download&id=11hBn2dwedVsb3KflJmETzxTL10jZPbTR",
+   "posted": false,
+   "source": "discovery",
+   "slot": "2026-12-26T16:15:00+03:00"
   }
  ]
 }
