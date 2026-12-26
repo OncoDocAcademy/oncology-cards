@@ -305,8 +305,10 @@
    "id": "2026-12-26-breakwater-encorafenib-cetuximab-braf-crc",
    "caption": "BREAKWATER: first-line encorafenib + cetuximab + mFOLFOX6 vs standard chemotherapy +/- bevacizumab in BRAF V600E-mutated metastatic colorectal cancer, 236 vs 243.\n- Median PFS 12.8 vs 7.1 months (HR 0.53, 95% CI 0.41-0.68, P<0.001); interim median OS 30.3 vs 15.1 months (HR 0.49, 95% CI 0.38-0.63, P<0.001).\n- Serious adverse events 46.1% vs 38.9%; safety consistent with each agent.\n- Verified current 2026-12-26: FDA traditional approval 24 Feb 2026, encorafenib + cetuximab + fluorouracil-based chemo (mFOLFOX6 or FOLFIRI; FOLFIRI cohort ORR 64% vs 39%).\nElez E, Yoshino T, Shen L, et al. N Engl J Med. 2025;392(24):2425-2437. DOI: 10.1056/NEJMoa2501912. PMID: 40444708.\nQuestions: 1) What were median PFS and OS in each group? 2) Which chemo backbones does the current FDA approval cover?\n\nAll links: https://oncodocacademy.github.io/",
    "video_url": "https://drive.google.com/uc?id=18j2psDBnSwGmeJwM7EvDJNDLQmlNFcGL&export=download",
-   "posted": false,
-   "slot": "2026-12-26T13:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-26T13:15:00+03:00",
+   "posted_at": "2026-12-26T10:16:01Z",
+   "message_id": 87
   }
  ]
 }
