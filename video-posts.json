@@ -296,8 +296,10 @@
    "id": "2026-12-26-mariposa-amivantamab-lazertinib-egfr-nsclc-os",
    "caption": "MARIPOSA final OS: first-line amivantamab-lazertinib vs osimertinib in EGFR-mutated (exon 19 del/L858R) advanced NSCLC, 429 vs 429, median follow-up 37.8 months.\n- HR for death 0.75 (95% CI 0.61-0.92, P=0.005); 3-year OS 60% vs 51%; median OS not reached vs 36.7 months.\n- Grade 3+ events 80% vs 52% (skin, VTE, infusion-related); no new safety signals.\n- Verified current 2026-12-26: FDA lazertinib label revised 04/2026 (anticoagulant prophylaxis first 4 months, skin prophylaxis); SC amivantamab FDA-approved 17 Dec 2025.\nYang JCH, Lu S, Hayashi H, et al. N Engl J Med. 2025;393(17):1681-1693. DOI: 10.1056/NEJMoa2503001. PMID: 40923797.\nQuestions: 1) What were HR and 3-year OS? 2) Which prophylaxis does the current label recommend?\n\nAll links: https://oncodocacademy.github.io/",
    "video_url": "https://drive.google.com/uc?id=1aNKXMl-y7Ws4yP1ZTNOUCY89PsLwTKua&export=download",
-   "posted": false,
-   "slot": "2026-12-26T07:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-26T07:15:00+03:00",
+   "posted_at": "2026-12-26T04:16:01Z",
+   "message_id": 85
   }
  ]
 }
