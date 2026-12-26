@@ -318,6 +318,13 @@
    "slot": "2026-12-26T19:15:00+03:00",
    "posted_at": "2026-12-26T16:15:59Z",
    "message_id": 89
+  },
+  {
+   "id": "2026-12-26-checkmate8hw-nivolumab-ipilimumab-msi-h-crc-final-os",
+   "caption": "CheckMate 8HW final OS: nivolumab + ipilimumab in MSI-H/dMMR metastatic colorectal cancer, 839 randomised, median follow-up 68.0 months.\n- OS vs nivolumab (all lines) HR 0.61 (95% CI 0.46-0.82, P=0.0009); OS vs chemotherapy (first-line) HR 0.37 (95% CI 0.24-0.57, P<0.0001).\n- First-line vs nivolumab OS HR 0.66 (95% CI 0.44-0.99, P=0.0432) did not meet the prespecified significance threshold. Grade 3/4 TRAEs 22% vs 14%.\n- Verified current 2026-12-26: final OS Ann Oncol Dec 2026; FDA approved nivo+ipi 8 Apr 2025.\nLonardi S, Lenz HJ, Elez E, et al. Ann Oncol. 2026;37(12):1615-1627. DOI: 10.1016/j.annonc.2026.09.009. PMID: 42926106. https://doi.org/10.1016/j.annonc.2026.09.009\nQuestions: 1) Which two OS comparisons were significant? 2) Why is first-line HR 0.66 vs nivolumab not proof?\n\nAll our channels are in the pinned post 📌",
+   "video_url": "https://drive.google.com/uc?id=17wwkYVGKl-agNvGTlhx5c9-S4fw1ODhr&export=download",
+   "posted": false,
+   "slot": "2026-12-27T01:15:00+03:00"
   }
  ]
 }
