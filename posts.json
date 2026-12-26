@@ -364,8 +364,10 @@
    "id": "2026-12-25-oligometastatic-mdt",
    "caption": "Oligometastatic disease: adding metastasis-directed therapy (MDT) to systemic therapy improved PFS in the phase II EXTEND trial (334 patients per protocol; HR 0.54, 95% CI 0.41-0.72; median 25.4 vs 14.0 months) but not overall survival (HR 0.96, 0.65-1.41; P=.815). Benefit was histology-specific: pancreas and prostate baskets positive, breast and kidney inconclusive, with an OS signal against MDT in the kidney basket. In oligometastatic NSCLC after first-line therapy, NRG-LU002 (abstract only) found no PFS or OS gain (HR 0.93, P=.66; OS HR 1.05) and more grade ≥3 pneumonitis (10% vs 1%). EXTEND PFS was per-protocol with a one-sided P<.10 threshold. Sherry AD, et al. J Clin Oncol. 2026;44(29):2787-2799. doi:10.1200/JCO-25-02856; PMID 42142259. Iyengar P, et al. J Clin Oncol, published online Nov 23, 2026. doi:10.1200/JCO-25-02395; PMID 43071915.\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?export=download&id=1HZ48cPYYpZfjVRo1UPRbsPPFLt4L1zNn",
-   "posted": false,
-   "slot": "2026-12-26T04:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-26T04:15:00+03:00",
+   "posted_at": "2026-12-26T01:16:18Z",
+   "message_id": 84
   },
   {
    "id": "2026-12-25-esmo-her2-mutant-nsclc-sevabertinib-zongertinib",
