@@ -350,8 +350,10 @@
    "id": "2026-12-27-serena6-camizestrant-esr1-switch",
    "caption": "SERENA-6 extended analysis: switch to camizestrant + continued CDK4/6 inhibitor at ESR1 mutation emergence in ctDNA, before radiological progression, vs continue aromatase inhibitor + CDK4/6 inhibitor (157 vs 158; HR-positive, HER2-negative advanced breast cancer).\n- Updated PFS 16.8 vs 9.2 months, HR 0.45 (95% CI 0.34-0.59), cutoff 2 Jan 2026, median follow-up 23.5 months. Final PFS2 25.7 vs 19.1 months, HR 0.63 (0.46-0.86), P=0.0037.\n- Grade 3-4 neutropenia 27% vs 17%; serious AEs 15% vs 19%. FDA accelerated approval 4 Sep 2026 upon ESR1 detection (authorized test); OS HR 0.87, still maturing. Verified current 2026-12-27.\nTurner NC, Mayer EL, Park YH, et al. Lancet Oncol. 2026;27(8):941-958. DOI: 10.1016/S1470-2045(26)00287-1. PMID: 42442380. https://doi.org/10.1016/S1470-2045(26)00287-1\nQuestions: 1) Will you monitor ctDNA every 2-3 months in first line? 2) Does PFS2 settle the lead-time concern for you?\n\nAll our channels are in the pinned post 📌",
    "video_url": "https://drive.google.com/uc?id=1_nIWxu4swAiRirgTTqmIeWAxGF0WS5CY&export=download",
-   "posted": false,
-   "slot": "2026-12-27T19:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-27T19:15:00+03:00",
+   "posted_at": "2026-12-27T16:15:08Z",
+   "message_id": 101
   }
  ]
 }
