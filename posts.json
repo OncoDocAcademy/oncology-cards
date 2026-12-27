@@ -453,7 +453,9 @@
    "id": "2026-12-27-neoadjuvant-carboplatin-tnbc-pcr",
    "caption": "Early TNBC: adding carboplatin to neoadjuvant chemotherapy. ESMO 2026 CPG recommends carboplatin-taxane-pembrolizumab then anthracycline-cyclophosphamide-pembrolizumab for stage II-III TNBC [I, A]. In the JCO 2026 phase III trial (n=717), carboplatin improved OS (HR 0.74, 0.57-0.97; nominal P=.029) and pCR (54.5% vs 40.3%) but not EFS overall (HR 0.80, 0.62-1.03; P=.081), with benefit confined to premenopausal patients (OS HR 0.57, 0.40-0.82; interaction significant); no benefit postmenopausal (OS HR 1.06, 0.70-1.61). Pooled 3 RCTs (n=1,084): pCR OR 1.89 (1.41-2.55), EFS HR 0.71 (0.54-0.93), OS HR 0.93 (0.65-1.31). Trial had no pembrolizumab or capecitabine; single centre; 242/428 planned events.\n\nGupta S, et al. J Clin Oncol 2026;44(1):9-19. doi:10.1200/JCO-25-01023; PMID 41115255. ESMO CPG Nov 2026 (Ann Oncol 2027;38(1):9-26; doi:10.1016/j.annonc.2026.11.003). Felsheim BM, et al. JCO Oncol Adv 2026;3(4):e2600101.\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?export=download&id=1w0msqHAin81z1J81oLIvXpThGQLZtDkk",
-   "posted": false
+   "posted": true,
+   "posted_at": "2026-12-27T09:18:16Z",
+   "message_id": 96
   }
  ]
 }
