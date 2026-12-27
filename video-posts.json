@@ -327,6 +327,13 @@
    "slot": "2026-12-27T01:15:00+03:00",
    "posted_at": "2026-12-26T22:16:01Z",
    "message_id": 92
+  },
+  {
+   "id": "2026-12-27-checkmate901-nivolumab-ipilimumab-urothelial",
+   "caption": "CheckMate 901: first-line nivolumab + ipilimumab vs platinum chemotherapy in unresectable/metastatic urothelial carcinoma, 706 randomised.\n- Cisplatin-ineligible OS 19.1 vs 13.2 months, HR 0.79 (98.27% CI 0.61-1.01), p=0.025, missed prespecified boundary 0.017.\n- PD-L1 >=1% OS 17.2 vs 15.2 months, HR 0.87 (97.48% CI 0.61-1.23), p=0.36. Grade 3-4 TRAEs 48% vs 70%; serious TRAEs 39% vs 21%; attributed deaths 12 vs 2.\n- Authors: findings do not support unselected first-line use. Verified current 2026-12-27 (Lancet Oncol online 9 Dec 2026).\nGalsky MD, Sonpavde G, Powles T, et al. Lancet Oncol. 2026. DOI: 10.1016/S1470-2045(26)00516-4. PMID: 43160232. https://doi.org/10.1016/S1470-2045(26)00516-4\nQuestions: 1) Why is p=0.025 not significant here? 2) How do you weigh 48% grade 3-4 TRAEs against 12 attributed deaths?\n\nAll our channels are in the pinned post 📌",
+   "video_url": "https://drive.google.com/uc?id=11o-XOsPonIRf5ZcyCOA64LzcSrtKhRam&export=download",
+   "posted": false,
+   "slot": "2026-12-27T07:15:00+03:00"
   }
  ]
 }
