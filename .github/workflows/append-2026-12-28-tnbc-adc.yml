@@ -1,0 +1,45 @@
+name: Append 2026-12-28 TNBC ADC card
+on:
+  push:
+    paths:
+      - .github/workflows/append-2026-12-28-tnbc-adc.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Append entry to posts.json
+        env:
+          ENTRY_B64: 'eyJpZCI6ICIyMDI2LTEyLTI4LWZpcnN0LWxpbmUtdG5iYy1hZGMiLCAiY2FwdGlvbiI6ICJBZHZhbmNlZCBUTkJDLCBmaXJzdCBsaW5lIHdpdGhvdXQgYSBjaGVja3BvaW50IGluaGliaXRvcjogRGF0by1EWGQgb3Igc2FjaXR1enVtYWIgZ292aXRlY2FuIFtJLCBBXSAoRVNNTyAyMDI2KS4gVFJPUElPTi1CcmVhc3QwMiAobj02NDQpOiBEYXRvLURYZCB2cyBjaGVtb3RoZXJhcHkgUEZTIDEwLjggdnMgNS42IG1vIChIUiAwLjU3LCA5OSUgQ0kgMC40NC0wLjczKSwgT1MgMjMuNyB2cyAxOC43IG1vIChIUiAwLjc5LCA5NS4wMSUgQ0kgMC42NC0wLjk4KSwgT1JSIDYzJSB2cyAyOSUuIEFTQ0VOVC0wMyAobj01NTgpOiBzYWNpdHV6dW1hYiBnb3ZpdGVjYW4gdnMgY2hlbW90aGVyYXB5IFBGUyA5LjcgdnMgNi45IG1vIChIUiAwLjYyLCAwLjUwLTAuNzcpLCBPUlIgNDglIHZzIDQ2JSwgT1MgaW1tYXR1cmUgKGRlc2NyaXB0aXZlIEhSIDAuOTgsIDAuNzUtMS4zMCkuIERhdG8tRFhkIHByZWZlcnJlZCBpZiByZWxhcHNlIHdpdGhpbiA2IG1vbnRocyBvZiBhZGp1dmFudCB0aGVyYXB5LiBObyBoZWFkLXRvLWhlYWQgdHJpYWw7IGV4cGxvcmF0b3J5IE9TIHN1Ymdyb3VwIEhScyA+MSBmb3IgVVMvQ2FuYWRhL0V1cm9wZSAoMS4yMikgYW5kIERGSSAwLTEyIG1vICgxLjAyKS4gRVNNTyBDUEcgTWF5IDIwMjYgKExpdmluZyBHdWlkZWxpbmUgdjIuMCBBdWcgMjAyNiksIGRvaToxMC4xMDE2L2ouYW5ub25jLjIwMjYuMDUuNzA3OyBBbm4gT25jb2wgMjAyNjszNzoxMDY2LTgwOyBOIEVuZ2wgSiBNZWQgMjAyNTszOTM6MTkxMi0yNS5cblxuQWxsIGxpbmtzOiBodHRwczovL29uY29kb2NhY2FkZW15LmdpdGh1Yi5pby8iLCAiaW1hZ2VfdXJsIjogImh0dHBzOi8vZHJpdmUuZ29vZ2xlLmNvbS91Yz9leHBvcnQ9ZG93bmxvYWQmaWQ9MWhDTXdPQjh0Mmt5TGJWdm1aRGZzSVo4ZHh2Umd3SGJCIiwgInBvc3RlZCI6IGZhbHNlfQ=='
+        run: |
+          python3 - <<'PY'
+          import base64, json, os
+          entry = json.loads(base64.b64decode(os.environ['ENTRY_B64']).decode('utf-8'))
+          p = 'posts.json'
+          data = json.load(open(p, encoding='utf-8'))
+          if any(x.get('id') == entry['id'] for x in data['posts']):
+              print('entry already present')
+          else:
+              data['posts'].append(entry)
+              with open(p, 'w', encoding='utf-8') as f:
+                  json.dump(data, f, indent=1, ensure_ascii=False)
+                  f.write('\n')
+              print('appended', entry['id'], 'total', len(data['posts']))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add posts.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Append 2026-12-28 TNBC first-line ADC card to queue'
+            git push
+          else
+            echo 'no posts change'
+          fi
+          git rm -f .github/workflows/append-2026-12-28-tnbc-adc.yml || true
+          if ! git diff --cached --quiet; then
+            git commit -m 'Remove one-shot queue workflow'
+            git push
+          fi
