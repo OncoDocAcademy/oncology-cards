@@ -1,0 +1,35 @@
+name: append-tnbc-entry
+
+on:
+  push:
+    paths:
+      - queue/append-2026-12-27.json
+
+permissions:
+  contents: write
+
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Append card to posts.json
+        run: |
+          python3 - <<'PY'
+          import json, os
+          entry = json.load(open('queue/append-2026-12-27.json', encoding='utf-8'))
+          data = json.load(open('posts.json', encoding='utf-8'))
+          if not any(p.get('id') == entry['id'] for p in data['posts']):
+              data['posts'].append(entry)
+          with open('posts.json', 'w', encoding='utf-8') as f:
+              json.dump(data, f, indent=1, ensure_ascii=False)
+              f.write('\n')
+          os.remove('queue/append-2026-12-27.json')
+          os.remove('.github/workflows/append-tnbc-entry.yml')
+          print('entries', len(data['posts']))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Queue 2026-12-27-neoadjuvant-carboplatin-tnbc-pcr card"
+          git push
