@@ -430,6 +430,14 @@
    "posted": true,
    "posted_at": "2026-12-26T21:13:47Z",
    "message_id": 91
+  },
+  {
+   "id": "2026-12-26-tracer-strategies-sentinel-node-breast-cancer",
+   "caption": "Breast sentinel node mapping: compared with blue dye, BD + ICG/F + RI had the highest odds of node identification (OR 18.46, 95% CI 3.22-105.84), then ICG/F + RI 5.92 (2.89-12.13), BD + ICG/F 4.71 (2.93-7.59), single ICG/F 2.73 (1.80-4.12), RI 2.44 (1.49-4.00); carbon nanoparticles and CEUS did not. Advantages of ICG/F, ICG/F + RI and RI over BD were confined to upfront surgery (OR 2.99, 1.60-5.58; interaction P <= .03). Multitracer mapping may be considered when maximizing identification is a priority; ICG/F where nuclear medicine is unavailable, pending randomized confirmation. 62 studies (8 RCTs, 10,510 patients), mostly nonrandomized; confidence low or very low; outcome identification, not survival.\n\nYong EY, et al. JAMA Surg, online 23 Dec 2026. doi:10.1001/jamasurg.2026.6079 · PMID 43231472 (abstract-only)\n\nAll links: https://oncodocacademy.github.io/",
+   "image_url": "https://drive.google.com/uc?export=download&id=19uMqXLB17c3YNM96QJ3C0mjDRUA9Q5Cl",
+   "posted": false,
+   "source": "updates",
+   "slot": "2026-12-27T22:15:00+03:00"
   }
  ]
 }
