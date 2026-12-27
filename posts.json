@@ -465,6 +465,13 @@
    "source": "guidelines",
    "posted_at": "2026-12-27T10:06:08Z",
    "message_id": 97
+  },
+  {
+   "id": "2026-12-27-bsh-pcnsl-matrtix-thiotepa-ahsct",
+   "caption": "Newly diagnosed PCNSL: BSH 2026 guideline for primary CNS and primary vitreoretinal DLBCL (Br J Haematol, 25 Dec 2026).\n\n- Fit, ≤70 years (1A): four cycles MATRix (HD-MTX, cytarabine, thiotepa, rituximab) then thiotepa-AHSCT; ECOG 0-3 if <65, 0-2 if 65-70; not over 70\n- HD-MTX backbone (1A): ≥3 g/m2, 500 mg/m2 bolus over 30 min then 2-4 h infusion; no intrathecal chemotherapy (1B)\n- Unfit for MATRix (1B): R-MA to 10 mg/kg thiotepa-AHSCT, typically ≤80 years; MARTA two cycles (2B)\n- Unfit for AHSCT (1B): R-MP or comparable; WBRT by age and response (2B); BEAM not used for conditioning (1B)\n- IELSG32: 7-year ITT PFS 52% (95% CI 41-57); per-protocol 7-year OS 70% with MATRix + thiotepa-AHSCT\n\nCwynarski K, Baggio D, Smith J, et al.; British Society for Haematology. Br J Haematol. 2026 Dec 25. doi:10.1111/bjh.71031; PMID 43242134. Current version checked 27 Dec 2026.\n\nAll links: https://oncodocacademy.github.io/",
+   "image_url": "https://drive.google.com/uc?export=download&id=1JXhYdNwcB8WfZ6gF1uE2QuIxUnzjqGez",
+   "posted": false,
+   "source": "guidelines"
   }
  ]
 }
