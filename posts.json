@@ -461,8 +461,10 @@
    "id": "2026-12-26-eau-adjuvant-ccrcc-pembrolizumab-belzutifan",
    "caption": "Resected clear-cell RCC: which adjuvant immunotherapy? 2026 EAU update (online 23 Dec 2026).\n\n- KEYNOTE-564 risk (Strong): offer adjuvant pembrolizumab for intermediate-high, high or M1 NED\n- LITESPARK-022 risk (Weak): offer pembrolizumab + belzutifan; DFS HR 0.72 (0.59-0.87), 24-mo DFS 80.7% vs 73.7%; OS immature (HR 0.78, 0.51-1.19)\n- Durvalumab + tremelimumab (Weak): do not offer in intermediate-/high-risk RCC (Leibovich); RAMPART terminated early, underpowered\n- If adjuvant therapy is planned (Strong): discuss contradictory ICI trials, overtreatment and immune toxicity\n- LITESPARK-022 vs pembrolizumab + placebo: grade >=3 AEs 52.1% vs 30.2%\n\nBedke J, Abu Ghanem Y, Akdağcık Z, et al. 2026 Updated EAU Guidelines on the Use of Adjuvant Immune Checkpoint Inhibitor Combination Therapy for Renal Cell Carcinoma. Eur Urol. 2026 Dec 23. doi:10.1016/j.eururo.2026.11.021; PMID 43234680. Current version checked 26 Dec 2026; full text paywalled.\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?export=download&id=148nk5XO3uEniSh2I_EVVAq1tXMVN0fyy",
-   "posted": false,
-   "source": "guidelines"
+   "posted": true,
+   "source": "guidelines",
+   "posted_at": "2026-12-27T10:06:08Z",
+   "message_id": 97
   }
  ]
 }
