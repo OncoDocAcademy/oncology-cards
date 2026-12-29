@@ -503,9 +503,11 @@
    "id": "2026-12-28-allo-hsct-nutrition-support",
    "caption": "Allo-HSCT: does systematic nutrition support ease symptoms?\n\n- Secondary analysis of a randomised nutritional intervention trial, 117 adults (57 intervention, 60 control), 1-year follow-up; Oslo University Hospital\n- Intervention: systematic monitoring to optimise energy and protein intake (oral, enteral or parenteral); median 131.9 kJ/kg energy and 1.1 g/kg protein during hospitalisation vs standard nutritional care\n- Nausea/vomiting (p=0.015) and constipation (p<0.001) significantly lower with the intervention\n- Nutritional status declined in both groups after transplant, then improved; fewer malnourished at 3 weeks (p=0.020) and 6 weeks (p=0.028)\n- Abstract only; secondary analysis, single centre; no event counts or effect sizes in the abstract\n\nSundsbarm S, et al. Br J Nutr. 2026 Dec 28:1-19. doi:10.1017/S0007114526110101 · PMID 43244036\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?export=download&id=1Jx94NZJbOHo0qvFNEBfcv9sKi2dZ9VjL",
-   "posted": false,
+   "posted": true,
    "source": "discovery",
-   "slot": "2026-12-29T10:15:00+03:00"
+   "slot": "2026-12-29T10:15:00+03:00",
+   "posted_at": "2026-12-29T07:15:05Z",
+   "message_id": 114
   },
   {
    "id": "2026-12-28-hypofractionation-pbi",
