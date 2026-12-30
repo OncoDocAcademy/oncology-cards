@@ -531,9 +531,11 @@
    "id": "2026-12-29-melanoma-completion-node-dissection",
    "caption": "Sentinel node-positive melanoma: completion lymph node dissection does not add a survival benefit. Meta-analysis of 30 studies (28 cohorts, 2 randomised trials), 26,838 patients: no difference in recurrence-free (OR 1.09, 0.92-1.28), overall (OR 1.10, 0.93-1.30) or melanoma-specific survival (OR 0.94, 0.82-1.08); dissection improved nodal RFS (OR 0.54, 0.32-0.89) but adds surgical morbidity. Supports structured nodal surveillance over routine completion dissection. Abstract only. Keating M, et al. Melanoma Res 2026. doi:10.1097/CMR.0000000000001163; PMID 43244728.\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?export=download&id=1sqzof9sHoDzc-hg08B9frysC9cBEwhHD",
-   "posted": false,
+   "posted": true,
    "source": "discovery",
-   "slot": "2026-12-30T16:15:00+03:00"
+   "slot": "2026-12-30T16:15:00+03:00",
+   "posted_at": "2026-12-30T13:18:05Z",
+   "message_id": 120
   },
   {
    "id": "2026-12-30-dlbcl-polarix-pola-r-chp",
