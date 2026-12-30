@@ -1,0 +1,38 @@
+name: append-card-20261230-1100
+on:
+  push:
+    paths:
+      - .github/workflows/append-card-20261230-1100.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Append card entry to posts.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, urllib.request
+          REPO = os.environ['GITHUB_REPOSITORY']
+          TOKEN = os.environ['GITHUB_TOKEN']
+          API = 'https://api.github.com/repos/' + REPO + '/contents/'
+          H = {'Authorization': 'Bearer ' + TOKEN, 'Accept': 'application/vnd.github+json', 'User-Agent': 'pally-bot'}
+          def get(path):
+              return json.load(urllib.request.urlopen(urllib.request.Request(API + path, headers=H)))
+          def put(path, payload):
+              req = urllib.request.Request(API + path, data=json.dumps(payload).encode(), method='PUT', headers=dict(H, **{'Content-Type': 'application/json'}))
+              return json.load(urllib.request.urlopen(req))
+          entry = json.loads(base64.b64decode('eyJpZCI6ICIyMDI2LTEyLTMwLWV4YWx0My1lbnNhcnRpbmliLWNyaXpvdGluaWItYWxrLW5zY2xjIiwgImNhcHRpb24iOiAiQUxLLXBvc2l0aXZlIE5TQ0xDLCBmaXJzdCBsaW5lOiBlbnNhcnRpbmliIHZzIGNyaXpvdGluaWIgYXQgdGhlIGZpbmFsIGFuYWx5c2lzIG9mIHBoYXNlIDMgZVhhbHQzIChtSVRUIG49MjQ3LCBtZWRpYW4gZm9sbG93LXVwIDc3LjIgbW9udGhzKS4gTWVkaWFuIE9TIDc0LjAgdnMgNTUuNyBtb250aHMsIEhSIDAuODkgKDk1JSBDSSAwLjYzLTEuMjY7IENJIGNyb3NzZXMgMS4wLCBzbyBub3Qgc2lnbmlmaWNhbnQpLiBNZWRpYW4gUEZTIDI5LjcgdnMgMTIuOSBtb250aHMsIEhSIDAuNDcgKDAuMzQtMC42Myk7IG1lZGlhbiBET1IgMzcuNDUgdnMgMTMuMTQgbW9udGhzLCBIUiAwLjM5ICgwLjI4LTAuNTcpLiBTYWZldHkgY29uc2lzdGVudCB3aXRoIHByZXZpb3VzIHJlcG9ydHMsIG5vIG5ldyBzaWduYWxzLiBBYnN0cmFjdCBvbmx5OyBicmllZiByZXBvcnQuIExvdmx5IENNLCBldCBhbC4gSiBUaG9yYWMgT25jb2wgMjAyNi4gZG9pOjEwLjEwMTYvai5qdGhvLjIwMjYuMTA2NDY3OyBQTUlEIDQzMjUwNzY3LlxuXG5BbGwgbGlua3M6IGh0dHBzOi8vb25jb2RvY2FjYWRlbXkuZ2l0aHViLmlvLyIsICJpbWFnZV91cmwiOiAiaHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL3VjP2V4cG9ydD1kb3dubG9hZCZpZD0xQ2pHS1VLN0NWUU5pZUk2bmRMX0hHcWxldXdIN21CdzQiLCAicG9zdGVkIjogZmFsc2UsICJzb3VyY2UiOiAiZGlzY292ZXJ5IiwgInNsb3QiOiAiMjAyNi0xMi0zMVQxNjoxNTowMCswMzowMCJ9').decode('utf-8'))
+          cur = get('posts.json')
+          data = json.loads(base64.b64decode(cur['content']).decode('utf-8'))
+          if not any(p.get('id') == entry['id'] for p in data['posts']):
+              data['posts'].append(entry)
+              text = json.dumps(data, ensure_ascii=False, indent=1) + '\n'
+              r = put('posts.json', {'message': 'Add card ' + entry['id'] + ' (discovery)', 'content': base64.b64encode(text.encode()).decode(), 'sha': cur['sha']})
+              print('updated', r.get('commit', {}).get('sha'))
+          else:
+              print('entry already present')
+          PY
