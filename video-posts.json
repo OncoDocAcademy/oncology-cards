@@ -431,8 +431,10 @@
    "id": "2026-12-29-imvigor011-ctdna-atezolizumab-bladder",
    "caption": "IMvigor011: ctDNA-guided adjuvant atezolizumab after cystectomy for muscle-invasive bladder cancer. 761 monitored serially up to 1 year; 250 ctDNA-positive randomised 2:1 (167 vs 83), median follow-up 16.1 months.\n- Median DFS 9.9 vs 4.8 months, HR 0.64 (95% CI 0.47-0.87), P=0.005. Median OS 32.8 vs 21.1 months, HR 0.59 (0.39-0.90), P=0.01; survival follow-up still short.\n- Persistently ctDNA-negative (n=357, no study drug, exploratory): DFS 95% at 1 year, 88% at 2 years. Grade 3-4 AEs 28% vs 22%; related fatal AEs 2% vs none. FDA approved 15 May 2026 with FDA-authorized ctDNA test; verified current 2026-12-29.\nPowles T, Kann AG, Castellano D, et al. N Engl J Med. 2025;393(24):2395-2408. DOI: 10.1056/NEJMoa2511885. PMID: 41124204. https://doi.org/10.1056/NEJMoa2511885\nQuestions: 1) Is serial ctDNA feasible in your centre? 2) How do you choose vs other adjuvant options, given a placebo comparator?\n\nAll our channels are in the pinned post 📌",
    "video_url": "https://drive.google.com/uc?id=1WjGKzObkrXTWAUaq-2aqyzPNDEie8gIv&export=download",
-   "posted": false,
-   "slot": "2026-12-30T19:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-30T19:15:00+03:00",
+   "posted_at": "2026-12-30T16:15:12Z",
+   "message_id": 121
   },
   {
    "id": "2026-12-30-dellphi305-tarlatamab-durvalumab-maintenance-sclc",
