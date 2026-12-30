@@ -522,8 +522,10 @@
    "id": "2026-12-29-hodgkin-pet2-guided-breccadd",
    "caption": "Advanced cHL, fit ≤60 y: PET/CT after 2 BrECADD cycles picks 4 cycles (DS ≤3) or 6 (DS ≥4); HD21 5-year PFS 93.6% vs 90.6% with eBEACOPP, 5-year OS 98% both; 6 cycles of N-AVD is the 1A alternative and the 2A standard for fit patients >60 y. EHA Clinical Practice Guidelines 2026 (HemaSphere 2026;10(6):e70422; doi:10.1002/hem3.70422; PMID 42345030).\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?export=download&id=1LpFHMM-iRkvi058PIvDib8e6jW6JqU0K",
-   "posted": false,
-   "slot": "2026-12-30T10:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-30T10:15:00+03:00",
+   "posted_at": "2026-12-30T07:18:05Z",
+   "message_id": 119
   },
   {
    "id": "2026-12-29-melanoma-completion-node-dissection",
