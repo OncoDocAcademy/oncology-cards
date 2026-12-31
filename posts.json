@@ -550,9 +550,11 @@
    "id": "2026-12-30-exalt3-ensartinib-crizotinib-alk-nsclc",
    "caption": "ALK-positive NSCLC, first line: ensartinib vs crizotinib at the final analysis of phase 3 eXalt3 (mITT n=247, median follow-up 77.2 months). Median OS 74.0 vs 55.7 months, HR 0.89 (95% CI 0.63-1.26; CI crosses 1.0, so not significant). Median PFS 29.7 vs 12.9 months, HR 0.47 (0.34-0.63); median DOR 37.45 vs 13.14 months, HR 0.39 (0.28-0.57). Safety consistent with previous reports, no new signals. Abstract only; brief report. Lovly CM, et al. J Thorac Oncol 2026. doi:10.1016/j.jtho.2026.106467; PMID 43250767.\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?export=download&id=1CjGKUK7CVQNieI6ndL_HGqleuwH7mBw4",
-   "posted": false,
+   "posted": true,
    "source": "discovery",
-   "slot": "2026-12-31T16:15:00+03:00"
+   "slot": "2026-12-31T16:15:00+03:00",
+   "posted_at": "2026-12-31T13:18:04Z",
+   "message_id": 124
   },
   {
    "id": "2026-12-31-cart-relapsed-dlbcl",
