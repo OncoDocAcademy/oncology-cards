@@ -1,0 +1,30 @@
+name: append-card-20270101-0000
+on:
+  push:
+    paths:
+      - .github/workflows/append-card-20270101-0000.yml
+permissions:
+  contents: write
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Append card entry
+        env:
+          ENTRY_B64: "eyJpZCI6ICIyMDI3LTAxLTAxLW15ZWxvbWEtcXVhZHJ1cGxldC1pbmR1Y3Rpb24tbXJkIiwgImNhcHRpb24iOiAiVHJhbnNwbGFudC1lbGlnaWJsZSBuZXdseSBkaWFnbm9zZWQgbXllbG9tYTogc3RhcnQgd2l0aCBhIHF1YWRydXBsZXQsIHRoZW4gdHJlYXQgTVJEIGFzIGEgZ3VpZGUsIG5vdCBhIHN3aXRjaC5cblxuLSBBU0NPIDIwMjYgKDIuMi4xLCBzdHJvbmc7IG1vZGVyYXRlIGNlcnRhaW50eSk6IDQgbW9udGhzIG9mIGRhcmF0dW11bWFiIG9yIGlzYXR1eGltYWIgKyBWUmRcbi0gUEVSU0VVUyAobj03MDkpOiA0OC1tb250aCBQRlMgODQuMyUgdnMgNjcuNyUgKEhSIDAuNDIsIDAuMzAtMC41OSk7IE1SRC1uZWdhdGl2ZSAoMTBeLTUpIDc1LjIlIHZzIDQ3LjUlOyBELVZSZCBpbmR1Y3Rpb24gKyBjb25zb2xpZGF0aW9uLCBkYXJhdHVtdW1hYi1sZW5hbGlkb21pZGUgbWFpbnRlbmFuY2UgdnMgVlJkICsgbGVuYWxpZG9taWRlXG4tIEdNTUctSEQ3IChuPTY2Mik6IE1SRC1uZWdhdGl2ZSBhZnRlciB0cmFuc3BsYW50IDY2LjIlIHZzIDQ3LjclOyBQRlMgSFIgMC43MCAoMC41Mi0wLjk1KTsgbm8gY2xlYXIgZ2FpbiBpbiBXSE8gUFMgPjEsIFItSVNTIElJSSwgaGlnaC1yaXNrIGN5dG9nZW5ldGljc1xuLSBNUkQgbWF5IGJlIHZhbHVhYmxlIGZvciBkZXB0aCBvZiByZXNwb25zZSBidXQgc2hvdWxkIG5vdCBiZSByZWxpZWQgb24gYXMgdGhlIHNvbGUgbWVhc3VyZSAoQVNDTyAyLjUuMSwgbG93IGNlcnRhaW50eSwgY29uZGl0aW9uYWwpOyBPUyBpbW1hdHVyZSBpbiBib3RoIHRyaWFsc1xuXG5BU0NPIExpdmluZyBHdWlkZWxpbmUgdjIwMjcuMS41ICgxOCBEZWMgMjAyNik7IFNvbm5ldmVsZCBldCBhbC4gTiBFbmdsIEogTWVkIDIwMjQ7MzkwOjMwMS0zMTM7IE1haSBldCBhbC4gSiBDbGluIE9uY29sIDIwMjU7NDM6MTI3OS0xMjg4LlxuXG5BbGwgbGlua3M6IGh0dHBzOi8vb25jb2RvY2FjYWRlbXkuZ2l0aHViLmlvLyIsICJpbWFnZV91cmwiOiAiaHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL3VjP2V4cG9ydD1kb3dubG9hZCZpZD0xVWFrZWRTbWVPSEZxaDJ6VXVzcEFpdWx0QlhvamROM3oiLCAic2xvdCI6ICIyMDI3LTAxLTAyVDEwOjE1OjAwKzAzOjAwIiwgInBvc3RlZCI6IGZhbHNlfQ=="
+        run: |
+          python3 -c "
+import json, base64, os
+p='posts.json'
+d=json.load(open(p, encoding='utf-8'))
+e=json.loads(base64.b64decode(os.environ['ENTRY_B64']).decode('utf-8'))
+if not any(x.get('id')==e['id'] for x in d['posts']):
+    d['posts'].append(e)
+    open(p,'w',encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1))
+"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts.json
+          git commit -m "Queue myeloma quadruplet induction MRD card (2027-01-02 10:15)" || echo "no change"
+          git push
