@@ -541,8 +541,10 @@
    "id": "2026-12-30-dlbcl-polarix-pola-r-chp",
    "caption": "Frontline DLBCL, IPI ≥2: Pola-R-CHP beats R-CHOP on 5-year PFS (64.9% vs 59.1%; HR 0.77, 0.62–0.97), with no significant OS difference (5-year HR 0.85, 0.63–1.15; 7-year post-hoc HR 0.87, 0.66–1.15). Benefit is concentrated in ABC/non-GCB (PFS HR 0.38, 0.24–0.59; OS 0.49, 0.28–0.88); GCB no benefit (PFS HR 1.07, 0.74–1.56); DHL/THL discordant (central 3.18 vs investigator 0.84). ESMO 2025: R-Pola-CHP [I, A] for stage III–IV, fit <80 y, IPI ≥2. NCCN v1.2027 (14 Dec 2026): Pola-R-CHP preferred, more so non-GCB/ABC; tafa-len-R-CHOP preferred 2A if IPI ≥3. ESMO Living v1.2 (Oct 2026): adds tafa-len-R-CHOP for fit <80 y, IPI >2 or aaIPI >1 (frontMIND: PFS HR 0.75, 0.59–0.96; OS immature; grade ≥3 TEAE 87% vs 76%). Morschhauser F, et al. J Clin Oncol 2025;43:3698-3705; PMID 40991874. Lenz G, et al. Lancet 2026;407:2528-2541; PMID 42217458. Pomeroy AE, et al. JCO Oncol Pract 2026; doi:10.1200/OP-26-00684. NCCN v1.2027; ESMO 2025 / Living v1.2.\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?export=download&id=1koTFQyLu9EpWxO2tSQQn-XyhFy_EyxgQ",
-   "posted": false,
-   "slot": "2026-12-31T10:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-31T10:15:00+03:00",
+   "posted_at": "2026-12-31T07:18:05Z",
+   "message_id": 123
   },
   {
    "id": "2026-12-30-exalt3-ensartinib-crizotinib-alk-nsclc",
