@@ -570,6 +570,13 @@
    "posted": false,
    "source": "discovery",
    "slot": "2027-01-01T16:15:00+03:00"
+  },
+  {
+   "id": "2027-01-01-myeloma-quadruplet-induction-mrd",
+   "caption": "Transplant-eligible newly diagnosed myeloma: start with a quadruplet, then treat MRD as a guide, not a switch.\n\n- ASCO 2026 (2.2.1, strong; moderate certainty): 4 months of daratumumab or isatuximab + VRd\n- PERSEUS (n=709): 48-month PFS 84.3% vs 67.7% (HR 0.42, 0.30-0.59); MRD-negative (10^-5) 75.2% vs 47.5%; D-VRd induction + consolidation, daratumumab-lenalidomide maintenance vs VRd + lenalidomide\n- GMMG-HD7 (n=662): MRD-negative after transplant 66.2% vs 47.7%; PFS HR 0.70 (0.52-0.95); no clear gain in WHO PS >1, R-ISS III, high-risk cytogenetics\n- MRD may be valuable for depth of response but should not be relied on as the sole measure (ASCO 2.5.1, low certainty, conditional); OS immature in both trials\n\nASCO Living Guideline v2027.1.5 (18 Dec 2026); Sonneveld et al. N Engl J Med 2024;390:301-313; Mai et al. J Clin Oncol 2025;43:1279-1288.\n\nAll links: https://oncodocacademy.github.io/",
+   "image_url": "https://drive.google.com/uc?export=download&id=1UakedSmeOHFqh2zUuspAiultBXojdN3z",
+   "slot": "2027-01-02T10:15:00+03:00",
+   "posted": false
   }
  ]
 }
