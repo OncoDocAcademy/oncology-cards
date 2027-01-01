@@ -560,8 +560,10 @@
    "id": "2026-12-31-cart-relapsed-dlbcl",
    "caption": "Early relapse (≤12 mo) or refractory DLBCL: second-line CAR-T beats standard care: axi-cel (ZUMA-7) 2-yr EFS 41% vs 16% (HR 0.40, 0.31–0.51), 4-yr OS HR 0.73 (0.54–0.98); liso-cel (TRANSFORM) 36-mo PFS 51% vs 26.5% (HR 0.422, 0.279–0.639), OS HR 0.757 (0.481–1.191). Toxicity: CRS 92% vs 49% (grade ≥3 6% vs 1%), neurologic events 60% vs 11% (grade ≥3 21% vs 4%); CRS ≥2 → tocilizumab, ICANS → dexamethasone. EHA 2025: early relapse → axi-cel or liso-cel [I,A]; late >12 mo, fit → salvage + ASCT [I,B]; PS ≥2, large volume or rapidly rising LDH may not be appropriate; bridging in most. FDA boxed warning: T-cell malignancies. Locke et al. NEJM 2022; Westin et al. NEJM 2023; Kamdar et al. JCO 2025; Thieblemont et al. HemaSphere 2025.\n\nAll links: https://oncodocacademy.github.io/\n",
    "image_url": "https://drive.google.com/uc?export=download&id=1K2SkHCEsjPMbyx_CfJjqQfCLcZIQ8xyG",
-   "posted": false,
-   "slot": "2027-01-01T10:15:00+03:00"
+   "posted": true,
+   "slot": "2027-01-01T10:15:00+03:00",
+   "posted_at": "2027-01-01T13:59:05Z",
+   "message_id": 128
   },
   {
    "id": "2026-12-31-fortitude-101-bemarituzumab-gastric",
